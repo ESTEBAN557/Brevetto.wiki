@@ -1,6 +1,6 @@
 # Brevetto
 
-> Intelligent Document Management Platform
+> Intelligent Document Processing Platform
 
 Welcome to the official documentation of **Brevetto**, an intelligent document management platform designed to optimize the registration, classification, storage, and retrieval of contract-related documentation.
 
