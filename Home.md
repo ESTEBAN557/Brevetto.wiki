@@ -20,17 +20,17 @@ The initial documentation has been organized following the project's Sprint 0 de
 
 ## Sprint 0
 
-- Project Overview
-- Requirements Elicitation
-- User Story Mapping
-- Product Backlog
-- Sprint 1 Planning
-- MVP Scope
-- System Architecture
-- Domain Model
-- Architectural Components
-- UI Prototype
-- Prototype Validation
+- [[Project Overview]]
+- [[Requirements Elicitation]]
+- [[User Story Mapping]]
+- [[Product Backlog]]
+- [[Sprint 1 Planning]]
+- [[MVP Scope]]
+- [[System Architecture]]
+- [[Domain Model]]
+- [[Architectural Components]]
+- [[UI Prototype]]
+- [[Prototype Validation]]
 
 ---
 
