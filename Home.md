@@ -18,19 +18,54 @@ The initial documentation has been organized following the project's Sprint 0 de
 
 # Documentation Structure
 
-## Sprint 0
+## Product
 
 - [[Project Overview]]
+- [[Project Team]]
+- [[Target Audience & System Context]]
+- [[User Interaction Flows]]
+- [[Glossary]]
+
+---
+
+## Requirements
+
 - [[Requirements Elicitation]]
+- [[Functional Requirements]]
+- [[Competitive Analysis]]
+
+---
+
+## Planning
+
 - [[User Story Mapping]]
 - [[Product Backlog]]
 - [[Sprint 1 Planning]]
+
+---
+
+## Architecture
+
 - [[MVP Scope]]
-- [[System Architecture]]
+- [[Quality Attributes]]
 - [[Domain Model]]
-- [[Architectural Components]]
+- [[Architecture Components]]
+- [[Component Diagram]]
+
+---
+
+## Design
+
 - [[UI Prototype]]
 - [[Prototype Validation]]
+
+---
+
+## Project Management
+
+- [[Client Agreements]]
+- [[Meeting Minutes]]
+- [[Sprint Ceremonies]]
 
 ---
 
