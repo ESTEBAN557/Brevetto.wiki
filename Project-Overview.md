@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Brevetto is an AI-powered document management platform designed to modernize and automate the management of contract-related documentation.
+Brevetto is an AI-powered document Processing platform designed to modernize and automate the management of contract-related documentation.
 
 The project aims to replace manual document classification and filing processes with an intelligent digital solution that streamlines document registration, organization, retrieval, and traceability while improving operational efficiency and reducing human error.
 
