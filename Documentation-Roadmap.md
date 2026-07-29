@@ -29,7 +29,7 @@
 | Wiki Page | Sprint Deliverable | Status |
 |-----------|--------------------|:------:|
 | Project Overview | Problem Description & Software Solution | 🟨 |
-| Project Team | Team Members & Roles | ⬜ |
+| Project Team | Team Members & Roles | 🟨 |
 | Target Audience & System Context | Target Audience + Context Diagram | ⬜ |
 | User Interaction Flows | User Interaction Process | ⬜ |
 | Glossary | Business Terms | ⬜ |
