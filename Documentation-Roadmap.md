@@ -32,7 +32,7 @@
 | Project Team | Team Members & Roles | 🟨 |
 | Target Audience & System Context | Target Audience + Context Diagram | ⬜ |
 | User Interaction Flows | User Interaction Process | ⬜ |
-| Glossary | Business Terms | ⬜ |
+| Glossary | Business Terms | 🟨 |
 
 ---
 
