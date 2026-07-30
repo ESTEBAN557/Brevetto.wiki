@@ -11,7 +11,7 @@ This page identifies the members of the project team, their institutional contac
 | <img src="images/team/member-1.jpg" alt="Member 1" width="90"/> | Esteban Alvarez Garcia | ealvarezg4@eafit.edu.co | Scrum Master |
 | <img src="images/team/member-2.jpg" alt="Member 2" width="90"/> | Isabella Bejarano López | ibejaranol@eafit.edu.co | Frontend Developer |
 | <img src="images/team/member-3.jpg" alt="Member 3" width="90"/> | Felipe Giraldo Neira | fgiraldon@eafit.edu.co | Software Architect |
-| <img src="images/team/member-4.jpg" alt="Member 4" width="90"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | QA Engineer |
+| <img src="images/team/member-4.jpg" alt="Member 4" width="90"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | Tester/QA |
 | <img src="images/team/member-4.jpg" alt="Member 4" width="90"/> | Juan David Ortiz Moncada | jdortizm@eafit.edu.co | Backend Developer |
 
 ## Role Responsibilities
