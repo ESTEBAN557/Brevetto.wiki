@@ -98,7 +98,7 @@
 | Section | Completed | Total |
 |----------|:---------:|:-----:|
 | Home | 0 | 1 |
-| Product Definition | 0 | 5 |
+| Product Definition | 1 | 5 |
 | Requirements | 0 | 3 |
 | Planning | 0 | 3 |
 | Architecture | 0 | 5 |
