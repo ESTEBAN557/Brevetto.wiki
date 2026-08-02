@@ -54,7 +54,7 @@
 
 | Wiki Page | Sprint Deliverable | Status |
 |-----------|--------------------|:------:|
-| User Story Mapping | Story Mapping | ⬜ |
+| User Story Mapping | Story Mapping | ✅ |
 | Product Backlog | Product Backlog | ⬜ |
 | Sprint 1 Planning | Sprint Planning | ⬜ |
 
