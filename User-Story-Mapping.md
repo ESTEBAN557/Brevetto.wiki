@@ -27,7 +27,7 @@ The Story Map reflects the current understanding of the product and may evolve a
 The complete User Story Map is maintained externally to facilitate collaborative editing and visualization.
 
 > **Story Mapping Board:**  
-> **[https://miro.com/app/board/uXjVH1poDdY=/?share_link_id=75248571530]**
+> **https://miro.com/app/board/uXjVH1poDdY=/?share_link_id=75248571530**
 
 ---
 
