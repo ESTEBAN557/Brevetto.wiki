@@ -11,10 +11,10 @@ The following table lists the project contributors, their institutional contact 
 | Photo | Full Name | Institutional Email | Project Role |
 | :---: | --------- | ------------------- | ------------ |
 | <img src="images/team/esteban-alvarez.jpg" alt="Esteban Alvarez Garcia" width="100"/> | Esteban Alvarez Garcia | ealvarezg4@eafit.edu.co | Scrum Master |
-| <img src="member-2.jpg" alt="Isabella Bejarano López" width="70"/> | Isabella Bejarano López | ibejaranol@eafit.edu.co | Frontend Developer |
-| <img src="member-3.jpg" alt="Felipe Giraldo Neira" width="90"/> | Felipe Giraldo Neira | fgiraldon@eafit.edu.co | Software Architect |
-| <img src="member-4.jpg" alt="Santiago Sanchez Lara" width="90"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | QA Engineer |
-| <img src="member-5.jpg" alt="Juan David Ortiz Moncada" width="90"/> | Juan David Ortiz Moncada | jdortizm@eafit.edu.co | Backend Developer |
+| <img src="member-2.jpg" alt="Isabella Bejarano López" width="100"/> | Isabella Bejarano López | ibejaranol@eafit.edu.co | Frontend Developer |
+| <img src="member-3.jpg" alt="Felipe Giraldo Neira" width="100"/> | Felipe Giraldo Neira | fgiraldon@eafit.edu.co | Software Architect |
+| <img src="member-4.jpg" alt="Santiago Sanchez Lara" width="100"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | QA Engineer |
+| <img src="member-5.jpg" alt="Juan David Ortiz Moncada" width="100"/> | Juan David Ortiz Moncada | jdortizm@eafit.edu.co | Backend Developer |
 
 ## Role Responsibilities
 
