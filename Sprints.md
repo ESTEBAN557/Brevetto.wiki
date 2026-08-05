@@ -2,7 +2,7 @@
 
 ---
 
-# Tabla de Contenido
+ Tabla de Contenido
 
 - Sección 1. Generalidades del Proyecto
 - Sección 2. Determinación de Necesidades
