@@ -7,7 +7,7 @@
 - Sección 1. Generalidades del Proyecto
 - Sección 2. Determinación de Necesidades
 - Sección 3. User Story Mapping y Backlog del Producto
-- Sprint 1 Planning
+- Sprint 0 Planning
 
 ---
 
@@ -158,7 +158,7 @@ Las tres aplicaciones analizadas ofrecen funcionalidades avanzadas de gestión d
 
 ---
 
-## Sprint 1 Planning
+## Sprint  Planning
 
 **Objetivo del Sprint**
 
