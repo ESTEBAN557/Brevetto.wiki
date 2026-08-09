@@ -187,7 +187,7 @@ The responsible person for each user story is defined directly within its corres
 | US-002 | Upload Digital Document | Juan David Ortiz Moncada |
 | US-004 | Create Document Record | Isabella Bejarano López |
 | US-005 | Capture Document Metadata | Esteban Alvarez Garcia |
-| US-006 | Record Registration Information | TBD |
+| US-006 | Record Registration Information | Santiago Sanchez Lara |
 | US-007 | Update Document Metadata | TBD |
 | US-008 | Create Contract Folder | TBD |
 | US-009 | Process Document Content | Felipe Giraldo Neira |
