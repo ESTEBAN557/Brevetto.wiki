@@ -1,3 +1,7 @@
+[← Back to Sprint 0 ](Sprint-0)
+
+[← Previous: Product Backlog ](Product-Backlog) 
+
 # Sprint 1 Planning
 
 ## Purpose
@@ -233,6 +237,3 @@ Product Backlog
              └── 21 Story Points
 
 ```
-
-
-
