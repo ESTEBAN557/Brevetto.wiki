@@ -62,4 +62,4 @@ Each User Story included in the backlog originates from one of the mapped user t
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | YYYY-MM-DD | Initial Story Mapping created for Sprint 0. |
+| 1.0 | 2026-08-02 | Initial Story Mapping created for Sprint 0. |
