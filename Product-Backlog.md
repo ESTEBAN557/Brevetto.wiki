@@ -9,7 +9,7 @@ functionality identified for the product. It is derived from the User
 Story Map and serves as the primary source for organizing, prioritizing,
 and planning the development of the system.
 
-------------------------------------------------------------------------
+---
 
 ## Overview
 
@@ -29,37 +29,25 @@ The backlog is used to:
 The backlog is expected to evolve as requirements are refined and new
 information is obtained during the development process.
 
-------------------------------------------------------------------------
+---
 
 ## Backlog Structure
 
 The Product Backlog is organized hierarchically into **epics** and
 **user stories**.
 
-  -----------------------------------------------------------------------
-  Element                             Description
-  ----------------------------------- -----------------------------------
-  **Epic**                            Groups related functionality around
-                                      a major product capability or
-                                      business area.
-
-  **User Story**                      Describes a specific functionality
-                                      from the perspective of the user
-                                      who benefits from it.
-
-  **Priority**                        Indicates the relative importance
-                                      of implementing the user story.
-
-  **Release**                         Identifies the planned product
-                                      release in which the story is
-                                      expected to be delivered.
-  -----------------------------------------------------------------------
+| Element | Description |
+| --- | --- |
+| **Epic** | Groups related functionality around a major product capability or business area. |
+| **User Story** | Describes a specific functionality from the perspective of the user who benefits from it. |
+| **Priority** | Indicates the relative importance of implementing the user story. |
+| **Release** | Identifies the planned product release in which the story is expected to be delivered. | 
 
 The initial Product Backlog contains a minimum of **20 user stories
 distributed across at least three epics**, as required for the Sprint 0
 deliverable.
 
-------------------------------------------------------------------------
+---
 
 ## Relationship with the Story Map
 
@@ -89,7 +77,7 @@ The Story Map provides the functional and user-centered organization of
 the product, while the Product Backlog provides the structured list of
 work items used for planning and development.
 
-------------------------------------------------------------------------
+---
 
 ## Prioritization
 
@@ -103,7 +91,7 @@ can be addressed in subsequent releases or sprints.
 Priorities may be refined as the product evolves and requirements are
 validated.
 
-------------------------------------------------------------------------
+---
 
 ## Product Backlog
 
@@ -119,11 +107,11 @@ their priorities, assignments, and planning information.
 For Sprint 0, the backlog must contain at least **20 user stories
 grouped into a minimum of three epics**.
 
-------------------------------------------------------------------------
+---
 
 ## Revision History
 
-  Version   Date         Description
-  --------- ------------ --------------------------------------------------
-  1.0       2026-08-03   Initial Product Backlog documented for Sprint 0.
+| Version | Date | Description |
+| --- | --- | --- |
+| 1.0 | 2026-08-03 | Initial Product Backlog documented for Sprint 0. |
 	
