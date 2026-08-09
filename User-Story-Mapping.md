@@ -58,10 +58,4 @@ Each User Story included in the backlog originates from one of the mapped user t
 - Story Points
 - Sprint Assignment
 
----
 
-## Revision History
-
-| Version | Date | Description |
-|---------|------|-------------|
-| 1.0 | 2026-08-02 | Initial Story Mapping created for Sprint 0. |
