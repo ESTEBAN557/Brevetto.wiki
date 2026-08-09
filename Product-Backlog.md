@@ -60,7 +60,7 @@ Product Backlog
       │
       ▼
 Release & Sprint Planning
-
+```
 
 The Story Map provides the functional and user-centered organization of the product, while the Product Backlog provides the structured list of work items used for planning and development.
 
@@ -84,5 +84,7 @@ The external backlog contains the current version of the user stories, their pri
 For Sprint 0, the backlog must contain at least 20 user stories grouped into a minimum of three epics.
 
 ## Revision History
-Version	Date	Description
-1.0	YYYY-MM-DD	Initial Product Backlog documented for Sprint 0.
+| Version | Date | Description |
+| 1.0 | 2027-08-04 | Initial Product Backlog documented for Sprint 0. |
+		
+	
