@@ -121,7 +121,7 @@ The detailed implementation tasks, acceptance criteria, test cases, and responsi
 ### US-009 — Process Document Content
 
 **Epic:** Document Processing  
-**Story Points:** 5
+**Story Points:** 3
 
 This story covers the processing of document content as part of the document processing functionality.
 
@@ -149,9 +149,9 @@ The following table provides traceability between the Sprint 1 scope and the cor
 | US-002 | Upload Digital Document | [US-002 — Upload Digital Document](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224080489&issue=ESTEBAN557%7CBrevetto%7C2) |
 | US-004 | Create Document Record | [US-004 — Create Document Record](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224672370&issue=ESTEBAN557%7CBrevetto%7C4) |
 | US-005 | Capture Document Metadata | [US-005 — Capture Document Metadata](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224680537&issue=ESTEBAN557%7CBrevetto%7C5) |
-| US-006 | Record Registration Information | [US-006 — Record Registration Information](#) |
-| US-007 | Update Document Metadata | [US-007 — Update Document Metadata](#) |
-| US-008 | Create Contract Folder | [US-008 — Create Contract Folder](#) |
+| US-006 | Record Registration Information | [US-006 — Record Registration Information](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224683357&issue=ESTEBAN557%7CBrevetto%7C6) |
+| US-007 | Update Document Metadata | [US-007 — Update Document Metadata](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224684821&issue=ESTEBAN557%7CBrevetto%7C7) |
+| US-008 | Create Contract Folder | [US-008 — Create Contract Folder](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224746194&issue=ESTEBAN557%7CBrevetto%7C9) |
 | US-009 | Process Document Content | [US-009 — Process Document Content](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=225386208&issue=ESTEBAN557%7CBrevetto%7C10) |
 
 ---
@@ -172,8 +172,8 @@ The selected Sprint 1 scope contains **8 user stories** with a total estimated e
 | Epic | User Stories | Story Points |
 | --- | ---: | ---: |
 | Document Registration | 7 | 16 |
-| Document Processing | 1 | 5 |
-| **Total** | **8** | **21** |
+| Document Processing | 1 | 3 |
+| **Total** | **8** | **19** |
 
 ---
 
