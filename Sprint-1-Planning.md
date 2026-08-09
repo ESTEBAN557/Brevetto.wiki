@@ -35,7 +35,7 @@ The following user stories were selected for Sprint 1 from the Product Backlog.
 | US-006 | Record Registration Information | Document Registration | 2 |
 | US-007 | Update Document Metadata | Document Registration | 2 |
 | US-008 | Create Contract Folder | Document Registration | 3 |
-| US-009 | Process Document Content | Document Processing | 5 |
+| US-009 | Process Document Content | Document Processing | 3 |
 
 ---
 
@@ -163,7 +163,7 @@ The selected Sprint 1 scope contains **8 user stories** with a total estimated e
 | Metric | Value |
 | --- | ---: |
 | User Stories | 8 |
-| Total Story Points | 21 |
+| Total Story Points | 19 |
 | Document Registration Stories | 7 |
 | Document Processing Stories | 1 |
 
