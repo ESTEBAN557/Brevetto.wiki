@@ -90,11 +90,3 @@ The complete Product Backlog is maintained in the project's project management p
 
 The external backlog contains the current version of the user stories, their priorities, assignments, and planning information.
 
----
-
-## Revision History
-
-| Version | Date | Description |
-| --- | --- | --- |
-| 1.0 | 2026-08-03 | Initial Product Backlog documented for Sprint 0. |
-	
