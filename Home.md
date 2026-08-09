@@ -16,6 +16,16 @@ The initial documentation has been organized following the project's Sprint 0 de
 
 ---
 
+# Sprint Navigation
+
+The documentation produced for the initial product definition is organized under **Sprint 0**.
+
+**[Go to Sprint 0 →](Sprint-0)**
+
+Sprint 0 provides a centralized entry point to the product definition, requirements, planning, architecture, interface design, supporting evidence, and presentation materials.
+
+---
+
 # Documentation Structure
 
 ## Product
