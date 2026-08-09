@@ -189,7 +189,7 @@ The responsible person for each user story is defined directly within its corres
 | US-005 | Capture Document Metadata | Esteban Alvarez Garcia |
 | US-006 | Record Registration Information | Santiago Sanchez Lara |
 | US-007 | Update Document Metadata | Felipe Giraldo Neira |
-| US-008 | Create Contract Folder | TBD |
+| US-008 | Create Contract Folder | Juan David Ortiz Moncada |
 | US-009 | Process Document Content | Felipe Giraldo Neira |
 
 ---
