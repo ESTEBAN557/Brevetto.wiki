@@ -233,8 +233,6 @@ Product Backlog
              └── 21 Story Points
 
 ```
-Each selected user story remains independently documented in the Product Backlog.
 
----
 
 
