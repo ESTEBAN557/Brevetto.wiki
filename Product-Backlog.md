@@ -60,6 +60,7 @@ Product Backlog
       │
       ▼
 Release & Sprint Planning
+
 ```
 
 The Story Map provides the functional and user-centered organization of the product, while the Product Backlog provides the structured list of work items used for planning and development.
