@@ -1,4 +1,5 @@
 [← Back to Sprint 0](Sprint-0)
+
 [← Previous: User Story Mapping](User-Story-Mapping) |
 
 # Product Backlog
@@ -90,6 +91,7 @@ The complete Product Backlog is maintained in the project's project management p
 > [Open the Product Backlog](https://github.com/users/ESTEBAN557/projects/1)
 
 The external backlog contains the current version of the user stories, their priorities, assignments, and planning information.
+
 
 
 [Next: Sprint 1 Planning →](Sprint-1-Planning)
