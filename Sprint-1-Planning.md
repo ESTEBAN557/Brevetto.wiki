@@ -145,7 +145,7 @@ The following table provides traceability between the Sprint 1 scope and the cor
 
 | ID | User Story | Product Backlog Item |
 | --- | --- | --- |
-| US-001 | Generate Registration Number | [US-001 — Generate Registration Number](#) |
+| US-001 | Generate Registration Number | [US-001 — Generate Registration Number](https://github.com/users/ESTEBAN557/projects/1?pane=issue&itemId=224066647&issue=ESTEBAN557%7CBrevetto%7C1) |
 | US-002 | Upload Digital Document | [US-002 — Upload Digital Document](#) |
 | US-004 | Create Document Record | [US-004 — Create Document Record](#) |
 | US-005 | Capture Document Metadata | [US-005 — Capture Document Metadata](#) |
@@ -153,8 +153,6 @@ The following table provides traceability between the Sprint 1 scope and the cor
 | US-007 | Update Document Metadata | [US-007 — Update Document Metadata](#) |
 | US-008 | Create Contract Folder | [US-008 — Create Contract Folder](#) |
 | US-009 | Process Document Content | [US-009 — Process Document Content](#) |
-
-> **Note:** Replace the placeholder links with the corresponding Product Backlog item URLs when the final links are available.
 
 ---
 
