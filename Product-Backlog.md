@@ -86,6 +86,7 @@ For Sprint 0, the backlog must contain at least 20 user stories grouped into a m
 
 ## Revision History
 | Version | Date | Description |
+| --- | --- | --- |
 | 1.0 | 2027-08-04 | Initial Product Backlog documented for Sprint 0. |
 		
 	
