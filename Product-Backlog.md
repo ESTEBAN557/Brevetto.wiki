@@ -1,6 +1,6 @@
 [← Back to Sprint 0](Sprint-0)
 
-[← Previous: User Story Mapping](User-Story-Mapping) |
+[← Previous: User Story Mapping](User-Story-Mapping) 
 
 # Product Backlog
 
