@@ -226,12 +226,11 @@ Sprint 0
 │   ├── Interface Prototype
 │   └── Prototype Validation
 │
-├── 6. Supporting Project Evidence
-│   ├── Client Agreements
-│   ├── Ceremony Evidence
-│   └── Project Repositories
-│
-└── 7. Sprint 0 Presentation
-    └── Sprint 0 Presentation
+|── 6. Supporting Project Evidence
+    ├── Client Agreements
+    ├── Ceremony Evidence
+    └── Project Repositories
+
+
 
 ```
