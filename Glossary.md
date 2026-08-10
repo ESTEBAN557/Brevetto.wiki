@@ -37,6 +37,3 @@ The extracted information can be processed automatically by software systems wit
 **Usage in this Project**
 
 OCR is used during the document ingestion process to extract relevant information that supports automatic document classification and indexing.
-
-
-## EXPEDIENTE, DOCUMENTO, CARPETA
