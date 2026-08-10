@@ -74,5 +74,3 @@ The prototype represents the initial interface proposal and is intended for vali
 It does not necessarily represent the final implementation of the system. Feedback obtained during prototype validation may result in changes to the interface and user flows.
 
 ---
-
-[← Back to Sprint 0](Sprint-0)
