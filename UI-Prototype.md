@@ -18,6 +18,8 @@ The interface makes it easy for users to understand what type of document they n
 Here, we are inside a document that is required from the client. In this example, we are looking at an ID document. We also have some additional information, such as who uploaded the document, the upload date, the last update, the expiration date, and the number of days remaining until the document expires.
 
 At the bottom, we have the **“Renew Document”** section. This option can be used when the document is about to expire and needs to be renewed, or when some information has changed and the client needs to update the document.
+The second option, **“Download Document,”** was designed so that if the user loses the original document they uploaded, they can easily download a copy directly from the database.
+
 
 
 # COMPANY HOME PAGE
