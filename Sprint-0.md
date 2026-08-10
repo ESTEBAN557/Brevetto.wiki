@@ -167,30 +167,6 @@ This section contains evidence related to:
 
 ---
 
-# 7. Sprint 0 Presentation
-
-The Sprint 0 presentation consolidates the main results of the sprint for presentation to the client and professors.
-
-### Documentation
-
-- [Sprint 0 Presentation](Sprint-0-Presentation)
-
-### Presentation Scope
-
-The presentation covers:
-
-- The problem addressed by the project.
-- Data and statistics supporting the identified problem.
-- The proposed software solution.
-- The proposed architecture.
-- Technologies selected for development.
-- Main system functionalities.
-- Interface prototypes.
-- Similar applications available in the market.
-- Competitive advantages of the proposed solution.
-
----
-
 ## Sprint 0 Documentation Map
 
 The following structure summarizes the relationship between the main Sprint 0 deliverables:
