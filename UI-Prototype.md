@@ -7,6 +7,11 @@ In the login section, users are asked to specify what type of user is trying to 
 # CUSTOMER HOME PAGE
 <img width="1361" height="713" alt="image" src="https://github.com/user-attachments/assets/34a1edc9-69e0-4980-b999-ce1fd5e1baba" />
 
+On the client’s home page, users have a clear overview of the validity of their legal documents. They can see which documents they need to upload and which ones require regular renewal based on their expiration dates.
+
+The interface makes it easy for users to understand what type of document they need to provide. It also gives them a clear view of the deadlines for submitting the required documents, as well as the validity and expiration dates of each document.
+
+
 ## Documents page
 <img width="1302" height="645" alt="image" src="https://github.com/user-attachments/assets/752a047c-ab08-44fa-92c9-2bd505835a90" />
 
