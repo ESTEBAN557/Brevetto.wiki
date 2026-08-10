@@ -1,10 +1,19 @@
 # LOGIN PAGE 
 <img width="1347" height="720" alt="image" src="https://github.com/user-attachments/assets/7e873522-13c6-4fcf-b1fa-e57f9f3d7bb6" />
+
 In the login section, users are asked to specify what type of user is trying to access the platform. At the moment, we have two types of users: the **administrative user**, who is responsible for managing and organizing all the documents, and the **client user**, which refers to the individuals or companies that have a lease agreement with the company.
 
 
 # CUSTOMER HOME PAGE
 <img width="1361" height="713" alt="image" src="https://github.com/user-attachments/assets/34a1edc9-69e0-4980-b999-ce1fd5e1baba" />
+
+## Documents page
+<img width="1302" height="645" alt="image" src="https://github.com/user-attachments/assets/752a047c-ab08-44fa-92c9-2bd505835a90" />
+
+Here, we are inside a document that is required from the client. In this example, we are looking at an ID document. We also have some additional information, such as who uploaded the document, the upload date, the last update, the expiration date, and the number of days remaining until the document expires.
+
+At the bottom, we have the **“Renew Document”** section. This option can be used when the document is about to expire and needs to be renewed, or when some information has changed and the client needs to update the document.
+
 
 # COMPANY HOME PAGE
 <img width="1361" height="719" alt="image" src="https://github.com/user-attachments/assets/d35963ce-e849-48e0-8d79-659244c97cf1" />
