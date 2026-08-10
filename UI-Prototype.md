@@ -1,5 +1,7 @@
 # LOGIN PAGE 
 <img width="1347" height="720" alt="image" src="https://github.com/user-attachments/assets/7e873522-13c6-4fcf-b1fa-e57f9f3d7bb6" />
+In the login section, users are asked to specify what type of user is trying to access the platform. At the moment, we have two types of users: the **administrative user**, who is responsible for managing and organizing all the documents, and the **client user**, which refers to the individuals or companies that have a lease agreement with the company.
+
 
 # CUSTOMER HOME PAGE
 <img width="1361" height="713" alt="image" src="https://github.com/user-attachments/assets/34a1edc9-69e0-4980-b999-ce1fd5e1baba" />
