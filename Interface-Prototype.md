@@ -166,7 +166,6 @@ The interface provides additional actions for:
 - Uploading a new document to the contractual record.
 - Reviewing the audit history of the document.
 
-![Contract File View](CONTRACT_FILE_IMAGE_LINK)
 
 ---
 
@@ -189,7 +188,7 @@ When the system cannot determine the classification with sufficient confidence, 
 
 This interface represents the transition from a fully manual classification process toward automated document classification with minimal human validation.
 
-![Document Filing](DOCUMENT_FILING_IMAGE_LINK)
+<img width="1342" height="707" alt="image" src="https://github.com/user-attachments/assets/849b9ab7-a9da-49ed-a10b-c2e697cca439" />
 
 ---
 
@@ -208,7 +207,7 @@ The submitted document is associated with the selected contract and the user rec
 
 This interface represents the web-based document registration process and reduces the need for an internal employee to receive and manually process documents submitted by external users.
 
-![External Document Portal](EXTERNAL_PORTAL_IMAGE_LINK)
+<img width="1340" height="692" alt="image" src="https://github.com/user-attachments/assets/cb1cebf8-ed08-4681-893c-fd76b5543213" />
 
 ---
 
@@ -235,7 +234,7 @@ The interface also represents automatic reminders associated with document expir
 
 Administrators can enable or disable the reminder functionality and manually send a reminder when necessary.
 
-![Client Document Validation](CLIENT_VALIDATION_IMAGE_LINK)
+<img width="1350" height="664" alt="image" src="https://github.com/user-attachments/assets/714f055b-27e5-4101-8bd8-c59f3933f542" />
 
 ---
 
