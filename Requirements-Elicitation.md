@@ -78,5 +78,5 @@ The resulting requirements were then organized into functional areas: automatic 
 
 The requirements elicitation process resulted in a set of functional requirements that describe the expected behavior of the Brevetto platform. These requirements serve as the basis for the system design and development and ensure that the proposed solution directly addresses the limitations of the current manual document management process.
 
+<img width="1600" height="865" alt="0cd352a4-2059-4853-8bb0-bc6200de2186" src="https://github.com/user-attachments/assets/d42391e8-1e57-470d-8b0b-d97ef33a009a" />
 
-FOTO <-
