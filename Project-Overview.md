@@ -43,12 +43,16 @@ The process depends entirely on human intervention for document identification, 
 
 ```mermaid
 flowchart TD
-    A[Physical documents or emails are received] --> B[Documents are scanned]
-    B --> C[Person manually identifies the contract or client]
-    C --> D[Corresponding folder is opened]
-    D --> E[Document is added to the contract PDF or digital file]
-    E --> F[Physical document is archived]
+    A[Documents or emails are received] --> B{Relevant information?}
+    B -->|Yes - Email| C[Email is printed]
+    B -->|Physical document| D[Document is scanned]
+    C --> D
+    D --> E[Manual identification of contract or client]
+    E --> F[Open corresponding folder]
+    F --> G[Add document to digital contract file]
+    G --> H[Archive physical document]
 ```
+
 
 The process depends entirely on human intervention for document identification, classification, and organization.
 
