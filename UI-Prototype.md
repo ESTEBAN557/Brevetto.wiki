@@ -89,9 +89,4 @@ This screen directly supports the project’s goal of improving **traceability a
 
 
 
-### In the mockup, we focused on the initial sections, where we can see what the user interaction with the website would look like, as well as how the website would look from the administrative side.
-To begin with, we have a login page where users have to specify who is accessing the platform: either an administrator or a client. The idea is to have different mockups depending on the type of user accessing the platform.
-### For the client side, we have:
-Required documents: A section where clients can see which documents they need to submit in order to keep all their paperwork and required documentation up to date.
-Deadlines: A section that shows the relevant deadlines. The idea is for clients to have a clear overview of when their documents are due, since some of these documents may take time to obtain. This allows them to keep track of the maximum deadlines for submitting the required documents and know exactly when each document needs to be submitted.
 
