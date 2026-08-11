@@ -25,6 +25,30 @@ The second option, **“Download Document,”** was designed so that if the user
 # COMPANY HOME PAGE
 <img width="1361" height="719" alt="image" src="https://github.com/user-attachments/assets/d35963ce-e849-48e0-8d79-659244c97cf1" />
 
+On the administrative side, the home page provides a general overview of the company’s active contracts. Administrators can quickly see important information, such as the number of documents required for each company, the company’s name, the status of the documents, which documents are still missing, and other relevant information.
+
+We also have the option to **“Create a New File,”** which allows administrators to easily and quickly create a new record for an incoming contract and make space for the new contract within the system.
+
+### File View
+<img width="1338" height="713" alt="image" src="https://github.com/user-attachments/assets/29ca078c-5bb2-42ad-b8c6-76aa286770a6" />
+
+“This is the view of an individual file — in this case, the **Aguas del Oriente** contract. At the top, we can see the client’s name, the contract number, the type of contract, and the date from which it has been active. This is the **digital folder** that replaces the PDF file that used to be created manually.
+
+On the left, we have the complete history of the file, organized chronologically by month — August, July, and so on going back in time. Each document shows its reference number and the exact date when it was received. This directly solves the problem we identified at the beginning: users no longer have to open a huge PDF and search through it page by page.
+
+**About the document type filters:**
+
+At the top of the timeline, we added filters by document type — invoices, emails, requests, letters, and so on. If someone only needs to see the invoices related to this contract, they don’t have to go through the entire history; they can simply apply the corresponding filter.
+
+**About the document viewer on the right:**
+
+When we click on any document in the timeline, a preview opens on the right. At the top, we can see the **“Automatically Classified”** label. This is important because it shows the user that the system automatically identified which contract the document belongs to, without anyone having to classify it manually.
+
+At the bottom right of the document, we can see the **filing stamp**, which includes the reference number, the date, and the exact time when the document was registered. This works as a digital version of the physical stamp they already use.
+
+From this section, users can also upload a new document directly to the file or review the **audit history**, where they can see who viewed, downloaded, or modified each document. This is the next screen I’m going to show you.”
+
+
 ### In the mockup, we focused on the initial sections, where we can see what the user interaction with the website would look like, as well as how the website would look from the administrative side.
 To begin with, we have a login page where users have to specify who is accessing the platform: either an administrator or a client. The idea is to have different mockups depending on the type of user accessing the platform.
 ### For the client side, we have:
