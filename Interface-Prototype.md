@@ -55,7 +55,7 @@ Users specify the type of user attempting to access the platform. The prototype 
 - **Administrative User:** responsible for managing and organizing documents and contractual records.
 - **Client User:** represents individuals or companies that have a contractual relationship with the company.
 
-![Login Page](<img width="1347" height="720" alt="image" src="https://github.com/user-attachments/assets/7e873522-13c6-4fcf-b1fa-e57f9f3d7bb6" />)
+<img width="1347" height="720" alt="image" src="https://github.com/user-attachments/assets/7e873522-13c6-4fcf-b1fa-e57f9f3d7bb6" />
 
 ---
 
@@ -73,7 +73,7 @@ The interface allows users to identify:
 
 This interface provides the client with a centralized view of the current status of their documentation.
 
-![Client Home](CLIENT_HOME_IMAGE_LINK)
+<img width="1361" height="713" alt="image" src="https://github.com/user-attachments/assets/34a1edc9-69e0-4980-b999-ce1fd5e1baba" />
 
 ---
 
@@ -94,7 +94,7 @@ The interface also provides actions related to document management:
 - **Renew Document:** allows the client to submit an updated version when the document needs to be renewed or its information has changed.
 - **Download Document:** allows the client to download a copy of the document stored in the system.
 
-![Document View](DOCUMENT_VIEW_IMAGE_LINK)
+<img width="1302" height="645" alt="image" src="https://github.com/user-attachments/assets/752a047c-ab08-44fa-92c9-2bd505835a90" />
 
 ---
 
@@ -112,7 +112,7 @@ Administrators can review information such as:
 
 The interface also provides a **Create New File** option, which allows administrators to create a new record for an incoming contract.
 
-![Administrative Home](ADMIN_HOME_IMAGE_LINK)
+<img width="1361" height="719" alt="image" src="https://github.com/user-attachments/assets/d35963ce-e849-48e0-8d79-659244c97cf1" />
 
 ---
 
@@ -129,6 +129,8 @@ At the top of the interface, the prototype displays information such as:
 
 The digital file consolidates the documents associated with the contract, replacing the previous approach of maintaining the contractual record as a manually assembled PDF.
 
+<img width="1338" height="713" alt="image" src="https://github.com/user-attachments/assets/29ca078c-5bb2-42ad-b8c6-76aa286770a6" />
+
 #### Document History
 
 The left side of the interface presents the document history chronologically.
@@ -136,6 +138,7 @@ The left side of the interface presents the document history chronologically.
 Documents are organized by month, and each entry displays its reference number and received date.
 
 This allows users to review the history of a contractual record without manually searching through a large PDF document.
+
 
 #### Document Type Filters
 
