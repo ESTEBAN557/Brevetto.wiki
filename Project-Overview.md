@@ -4,32 +4,25 @@
 
 Brevetto is an AI-powered document Processing platform designed to modernize and automate the management of contract-related documentation.
 
-The project aims to replace manual document classification and filing processes with an intelligent digital solution that streamlines document registration, organization, retrieval, and traceability while improving operational efficiency and reducing human error.
+The purpose of this project is to develop a document management platform for Coltebienes that automates the receipt, classification, filing, and consultation of documents associated with warehouse and commercial property lease agreements, reducing the reliance on manual processes currently carried out by administrative staff.
+
 
 ---
 
 ## Business Context
 
-Organizations that manage contracts generate a significant amount of documentation throughout the contract lifecycle, including correspondence, invoices, requests, official communications, legal documents, and supporting evidence.
-
-In many organizations, these documents are still processed manually. Physical documents are received, scanned, classified by personnel, and incorporated into the corresponding digital contract record. Likewise, relevant emails are often printed and manually added to the same archive.
-
-Although this workflow is functional, it becomes increasingly inefficient as document volume grows, making information management more time-consuming and error-prone.
-
----
+Coltebienes is a company specialized in the leasing and sale of warehouses and commercial properties. As part of its operations, each lease agreement requires the management of a considerable volume of legal and administrative documentation — both from the company and its tenants — which must be kept organized, up to date, and readily available for consultation and auditing at any time. This document management process is critical for ensuring legal compliance with the contracts and maintaining an effective operational relationship with each client.
 
 ## Business Problem
 
-The current document management process relies almost entirely on manual activities performed by administrative personnel.
+Currently, all documents related to a contract are managed manually: physical documents and emails are received, emails are printed, documents are scanned, and a person manually identifies which contract or client each document belongs to before adding it to the corresponding digital file.
 
-Each incoming document must be individually reviewed to determine the corresponding client or contract before being incorporated into its digital record. This dependency on manual classification introduces several operational challenges:
+This process:
 
-- Time-consuming document processing.
-- Risk of incorrect document classification.
-- Delayed document availability.
-- High operational workload.
-- Limited scalability as document volume increases.
-- Reduced efficiency when retrieving historical information.
+* Depends entirely on human intervention at every step.
+* Requires operational time that could otherwise be dedicated to other tasks.
+* Increases the possibility of classification errors, creating the risk of a document being assigned to the wrong contract or getting lost.
+* Does not provide clients (tenant companies) with direct visibility into the status of their legal documents or their expiration dates.
 
 These limitations directly impact productivity, information quality, and operational efficiency.
 
