@@ -1,30 +1,36 @@
-[← Back to Sprint 0](Sprint-0)
+# UI Prototype
 
-# Interface Prototype
+[← Back to Sprint 0](Sprint-0)
 
 ## Purpose
 
-This page presents the interactive prototype designed for the Brevetto platform.
+This page presents the interactive user interface prototype designed for the Brevetto platform.
 
-The prototype represents the proposed user interface and provides an initial representation of the main interactions and workflows of the system.
+The prototype provides an initial representation of the main interfaces, interactions, and workflows of the system. It is intended to support the visualization of the proposed solution and provide a basis for the initial user acceptance testing.
 
-It is intended to support the first user acceptance tests and validate the proposed interface before implementation.
+The prototype represents the proposed interface and does not necessarily reflect the final implementation of the system.
 
 ---
 
 ## Prototype Overview
 
-The prototype represents the main interfaces required for the initial Brevetto workflow.
+The prototype represents the main interfaces involved in the document management workflow.
 
-The design focuses on the interactions related to:
+The current prototype covers the following areas:
 
-- Document registration
-- Digital document submission
-- Document metadata
-- Contract association
-- Document classification
-- Document processing
-- Contractual record consultation
+- User access
+- Client document management
+- Contract record consultation
+- Document registration and filing
+- Automatic document classification
+- External document submission
+- Client document validation
+- Document traceability and consultation
+
+The interfaces are divided into two main perspectives:
+
+- **Client perspective:** focused on document submission, consultation, and document validity.
+- **Administrative perspective:** focused on contract records, document filing, classification, and client document validation.
 
 ---
 
@@ -34,7 +40,7 @@ The complete interactive prototype is available through the following link:
 
 **[Open Brevetto Interactive Prototype](PROTOTYPE_LINK)**
 
-The prototype allows users to navigate between the proposed interfaces and interact with the main elements of the system.
+The prototype allows users to navigate through the proposed interfaces and interact with the main elements of the document management workflow.
 
 ---
 
@@ -42,37 +48,237 @@ The prototype allows users to navigate between the proposed interfaces and inter
 
 ### Login
 
-![Brevetto Login](images/mockups/Login.png)
+The login interface provides the entry point to the Brevetto platform.
 
+Users specify the type of user attempting to access the platform. The prototype currently distinguishes between two user types:
 
+- **Administrative User:** responsible for managing and organizing documents and contractual records.
+- **Client User:** represents individuals or companies that have a contractual relationship with the company.
 
-### [Screen Name]
+![Login Page](<img width="1347" height="720" alt="image" src="https://github.com/user-attachments/assets/7e873522-13c6-4fcf-b1fa-e57f9f3d7bb6" />)
 
-Brief description of what the screen represents and its purpose within the system.
+---
 
-### [Screen Name]
+### Client Home
 
-Brief description of what the screen represents and its purpose within the system.
+The client home page provides an overview of the status of the client's required documents.
+
+The interface allows users to identify:
+
+- Documents that need to be submitted.
+- Documents that require renewal.
+- Document expiration dates.
+- The remaining validity of each document.
+- Deadlines associated with required documents.
+
+This interface provides the client with a centralized view of the current status of their documentation.
+
+![Client Home](CLIENT_HOME_IMAGE_LINK)
+
+---
+
+### Document View
+
+The document view provides detailed information about a document required from the client.
+
+For each document, the interface displays information such as:
+
+- The user who uploaded the document.
+- Upload date.
+- Last update.
+- Expiration date.
+- Remaining days until expiration.
+
+The interface also provides actions related to document management:
+
+- **Renew Document:** allows the client to submit an updated version when the document needs to be renewed or its information has changed.
+- **Download Document:** allows the client to download a copy of the document stored in the system.
+
+![Document View](DOCUMENT_VIEW_IMAGE_LINK)
+
+---
+
+### Administrative Home
+
+The administrative home page provides an overview of the company's active contractual records.
+
+Administrators can review information such as:
+
+- Client or company name.
+- Number of required documents.
+- Document status.
+- Missing documents.
+- Other relevant information associated with the contractual record.
+
+The interface also provides a **Create New File** option, which allows administrators to create a new record for an incoming contract.
+
+![Administrative Home](ADMIN_HOME_IMAGE_LINK)
+
+---
+
+### Contract File View
+
+The contract file view represents the digital record associated with a contract.
+
+At the top of the interface, the prototype displays information such as:
+
+- Client name.
+- Contract number.
+- Contract type.
+- Contract start date.
+
+The digital file consolidates the documents associated with the contract, replacing the previous approach of maintaining the contractual record as a manually assembled PDF.
+
+#### Document History
+
+The left side of the interface presents the document history chronologically.
+
+Documents are organized by month, and each entry displays its reference number and received date.
+
+This allows users to review the history of a contractual record without manually searching through a large PDF document.
+
+#### Document Type Filters
+
+The interface provides filters based on document type.
+
+Examples include:
+
+- Invoices
+- Emails
+- Requests
+- Letters
+
+These filters allow users to narrow the documents displayed in the contractual record.
+
+#### Document Preview
+
+When a document is selected from the history, a preview is displayed on the right side of the interface.
+
+The prototype includes an **Automatically Classified** indicator to communicate that the system has identified the contractual record associated with the document through the automated classification process.
+
+The document preview also includes a filing stamp containing the document reference number, date, and time of registration.
+
+The interface provides additional actions for:
+
+- Uploading a new document to the contractual record.
+- Reviewing the audit history of the document.
+
+![Contract File View](CONTRACT_FILE_IMAGE_LINK)
+
+---
+
+### Document Filing
+
+The document filing interface represents the bulk registration and classification of scanned or digital documents.
+
+The interface supports the process of submitting multiple documents for processing and classification.
+
+For each processed document, the prototype displays information related to:
+
+- Detected contract.
+- Document type.
+- Filing number.
+- Classification confidence.
+
+The classification process is intended to use information extracted from the documents to identify the corresponding contract and document type.
+
+When the system cannot determine the classification with sufficient confidence, the document can be flagged for manual review.
+
+This interface represents the transition from a fully manual classification process toward automated document classification with minimal human validation.
+
+![Document Filing](DOCUMENT_FILING_IMAGE_LINK)
+
+---
+
+### External Document Portal
+
+The external document portal provides an interface for external users to submit documents directly to the system.
+
+The user can:
+
+1. Enter the contract number.
+2. Select the document type.
+3. Upload the document.
+4. Submit the document.
+
+The submitted document is associated with the selected contract and the user receives a confirmation containing the corresponding filing number.
+
+This interface represents the web-based document registration process and reduces the need for an internal employee to receive and manually process documents submitted by external users.
+
+![External Document Portal](EXTERNAL_PORTAL_IMAGE_LINK)
+
+---
+
+### Client Document Validation
+
+The client document validation interface provides administrators with a view for supervising and managing the document status of a client or tenant company.
+
+The administrator can select a company and review its required legal documents and their current status.
+
+The prototype represents document statuses such as:
+
+- Valid
+- Expiring soon
+- Expired
+- Missing
+
+For each document, the administrative user can perform actions such as:
+
+- **Validate**
+- **Reject**
+- **Request Renewal**
+
+The interface also represents automatic reminders associated with document expiration.
+
+Administrators can enable or disable the reminder functionality and manually send a reminder when necessary.
+
+![Client Document Validation](CLIENT_VALIDATION_IMAGE_LINK)
 
 ---
 
 ## Main Interactions
 
-The prototype includes the following initial interactions:
+The prototype represents the following main interactions:
 
 | Interaction | Description |
-| --- | --- |
-| [Interaction] | [Description] |
-| [Interaction] | [Description] |
-| [Interaction] | [Description] |
-| [Interaction] | [Description] |
+|---|---|
+| User Access | Allows users to enter the platform according to their user type. |
+| Document Consultation | Allows clients to review the status and information of their documents. |
+| Document Renewal | Allows clients to submit an updated version of a document. |
+| Document Download | Allows users to retrieve a stored document. |
+| Contract File Consultation | Allows administrators to review the digital record associated with a contract. |
+| Document Filtering | Allows users to filter documents by document type. |
+| Document Filing | Allows administrators to submit and process documents for registration and classification. |
+| External Submission | Allows external users to submit documents through the web portal. |
+| Document Validation | Allows administrators to validate, reject, or request renewal of client documents. |
+| Audit History | Allows users to review the history of actions associated with documents. |
 
 ---
 
 ## Prototype Scope
 
-The prototype represents the initial interface proposal and is intended for validation purposes.
+The prototype focuses on the main interactions required to represent the proposed Brevetto document management workflow.
 
-It does not necessarily represent the final implementation of the system. Feedback obtained during prototype validation may result in changes to the interface and user flows.
+The current scope includes:
+
+- User access.
+- Client document management.
+- Contractual record consultation.
+- Document registration.
+- Automatic document classification.
+- External document submission.
+- Client document validation.
+- Document traceability.
+
+The prototype is intended for interface and workflow validation. It does not represent the final technical implementation of the system.
+
+Changes to the interface or workflows may be introduced based on the results obtained during prototype validation.
 
 ---
+
+## References
+
+- [Sprint 0](Sprint-0)
+- [Product Overview](Product-Overview)
+- [Functional Requirements](Functional-Requirements)
+- [User Story Mapping](User-Story-Mapping)
