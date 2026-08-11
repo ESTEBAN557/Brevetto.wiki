@@ -32,28 +32,25 @@ These limitations directly impact productivity, information quality, and operati
 
 The existing workflow follows a fully manual document management process.
 
-```mermaid
 flowchart TD
-
-A[Receive Physical or Digital Documents]
---> B[Scan Physical Documents]
-
-B --> C[Manually Identify Contract or Client]
-
-C --> D[Open Corresponding Digital Record]
-
-D --> E[Append Document to Contract File]
-
-E --> F[Archive Physical Document]
-
-A --> G[Print Important Emails]
-
-G --> B
-```
+    A[Physical documents or emails are received] --> B[Documents are scanned]
+    B --> C[Person manually identifies the contract or client]
+    C --> D[Corresponding folder is opened]
+    D --> E[Document is added to the contract PDF or digital file]
+    E --> F[Physical document is archived]
 
 The process depends entirely on human intervention for document identification, classification, and organization.
 
----
+flowchart TD
+    A[Documents or emails are received] --> B{Relevant information?}
+    B -->|Yes - Email| C[Email is printed]
+    B -->|Physical document| D[Document is scanned]
+    C --> D
+    D --> E[Manual identification of contract or client]
+    E --> F[Open corresponding folder]
+    F --> G[Add document to digital contract file]
+    G --> H[Archive physical document]
+
 
 ## Proposed Solution
 
