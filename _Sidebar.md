@@ -4,7 +4,7 @@
 
 - [Project Overview](Project-Overview)
 - [Project Team](Project-Team)
-- [Target Audience & System Context](Target-Audience-and-System-Context)
+- [Target Audience & System Context](Target-Audience-&-System-Context)
 - [User Interaction Flows](User-Interaction-Flows)
 - [Glossary](Glossary)
 
