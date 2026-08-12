@@ -4,32 +4,25 @@
 
 Brevetto is an AI-powered document Processing platform designed to modernize and automate the management of contract-related documentation.
 
-The project aims to replace manual document classification and filing processes with an intelligent digital solution that streamlines document registration, organization, retrieval, and traceability while improving operational efficiency and reducing human error.
+The purpose of this project is to develop a document management platform for Coltebienes that automates the receipt, classification, filing, and consultation of documents associated with warehouse and commercial property lease agreements, reducing the reliance on manual processes currently carried out by administrative staff.
+
 
 ---
 
 ## Business Context
 
-Organizations that manage contracts generate a significant amount of documentation throughout the contract lifecycle, including correspondence, invoices, requests, official communications, legal documents, and supporting evidence.
-
-In many organizations, these documents are still processed manually. Physical documents are received, scanned, classified by personnel, and incorporated into the corresponding digital contract record. Likewise, relevant emails are often printed and manually added to the same archive.
-
-Although this workflow is functional, it becomes increasingly inefficient as document volume grows, making information management more time-consuming and error-prone.
-
----
+Coltebienes is a company specialized in the leasing and sale of warehouses and commercial properties. As part of its operations, each lease agreement requires the management of a considerable volume of legal and administrative documentation — both from the company and its tenants — which must be kept organized, up to date, and readily available for consultation and auditing at any time. This document management process is critical for ensuring legal compliance with the contracts and maintaining an effective operational relationship with each client.
 
 ## Business Problem
 
-The current document management process relies almost entirely on manual activities performed by administrative personnel.
+Currently, all documents related to a contract are managed manually: physical documents and emails are received, emails are printed, documents are scanned, and a person manually identifies which contract or client each document belongs to before adding it to the corresponding digital file.
 
-Each incoming document must be individually reviewed to determine the corresponding client or contract before being incorporated into its digital record. This dependency on manual classification introduces several operational challenges:
+This process:
 
-- Time-consuming document processing.
-- Risk of incorrect document classification.
-- Delayed document availability.
-- High operational workload.
-- Limited scalability as document volume increases.
-- Reduced efficiency when retrieving historical information.
+* Depends entirely on human intervention at every step.
+* Requires operational time that could otherwise be dedicated to other tasks.
+* Increases the possibility of classification errors, creating the risk of a document being assigned to the wrong contract or getting lost.
+* Does not provide clients (tenant companies) with direct visibility into the status of their legal documents or their expiration dates.
 
 These limitations directly impact productivity, information quality, and operational efficiency.
 
@@ -38,29 +31,33 @@ These limitations directly impact productivity, information quality, and operati
 ## Current Process
 
 The existing workflow follows a fully manual document management process.
+```mermaid
+flowchart TD
+    A[Physical documents or emails are received] --> B[Documents are scanned]
+    B --> C[Person manually identifies the contract or client]
+    C --> D[Corresponding folder is opened]
+    D --> E[Document is added to the contract PDF or digital file]
+    E --> F[Physical document is archived]
+```
+The process depends entirely on human intervention for document identification, classification, and organization.
 
 ```mermaid
 flowchart TD
-
-A[Receive Physical or Digital Documents]
---> B[Scan Physical Documents]
-
-B --> C[Manually Identify Contract or Client]
-
-C --> D[Open Corresponding Digital Record]
-
-D --> E[Append Document to Contract File]
-
-E --> F[Archive Physical Document]
-
-A --> G[Print Important Emails]
-
-G --> B
+    A[Documents or emails are received] --> B{Relevant information?}
+    B -->|Yes - Email| C[Email is printed]
+    B -->|Physical document| D[Document is scanned]
+    C --> D
+    D --> E[Manual identification of contract or client]
+    E --> F[Open corresponding folder]
+    F --> G[Add document to digital contract file]
+    G --> H[Archive physical document]
 ```
+
 
 The process depends entirely on human intervention for document identification, classification, and organization.
 
----
+
+
 
 ## Proposed Solution
 
@@ -80,38 +77,41 @@ The proposed solution includes capabilities such as:
 
 The objective is to minimize manual intervention while maintaining human validation only when necessary.
 
----
+A document management platform with two differentiated interfaces based on the type of user:
+
+* **Administrative Portal (Coltebienes):** allows users to submit documents in batches with automatic classification (OCR/AI), access and manage files by contract, validate documents uploaded by clients, and review the audit history.
+* **Client Portal (Tenant Company):** allows each tenant to check the status of their required legal documents, upload or renew them, and receive automatic reminders before they expire.
+
+The system automatically classifies each incoming document, generates a filing number with the date, time, and user information, and stores it in the corresponding digital file. This minimizes manual intervention, limiting it to cases where the automatic classification does not have a sufficient confidence level.
+
+
 
 ## Project Objectives
 
 The primary objectives of Brevetto are:
 
-- Automate document classification and organization.
-- Reduce operational time required for document processing.
-- Minimize classification errors.
-- Centralize all contract-related documentation.
-- Improve accessibility to digital records.
-- Ensure complete document traceability.
-- Support both physical and digital document intake.
-- Maintain an up-to-date electronic record for every contract.
+1. Automate the classification and filing of incoming documents, both physical and digital.
+2. Consolidate the documents associated with each contract into a digital file, organized chronologically and by document type.
+3. Enable an external portal for third parties to submit documents directly, without relying on internal staff.
+4. Allow users to view, download, print, and filter documents within each file.
+5. Maintain complete traceability and audit records of all actions performed on each document.
+6. Automatically notify clients about documents that are approaching their expiration date or have already expired.
 
----
 
 ## Expected Benefits
 
 The implementation of Brevetto is expected to provide the following benefits:
 
-| Area | Expected Benefit |
-|------|------------------|
-| Productivity | Reduced manual effort during document processing |
-| Accuracy | Fewer document classification errors |
-| Accessibility | Faster document retrieval |
-| Traceability | Complete history of document operations |
-| Organization | Centralized electronic records |
-| Scalability | Improved handling of increasing document volumes |
-| Compliance | Better control over document lifecycle |
+## Objectives and Expected Benefits
 
----
+| # | Objective | Expected Benefit |
+|---|-----------|------------------|
+| 1 | Automate the classification and filing of incoming documents, both physical and digital. | Reduced operational time by eliminating manual document classification and filing. |
+| 2 | Consolidate the documents associated with each contract into a digital file, organized chronologically and by document type. | Always up-to-date files, readily available for immediate access and consultation. |
+| 3 | Enable an external portal for third parties to submit documents directly, without relying on internal staff. | Client self-service, reducing the need for clients to contact Coltebienes. |
+| 4 | Allow users to view, download, print, and filter documents within each file. | Faster and easier access to contract documentation. |
+| 5 | Maintain complete traceability and audit records of all actions performed on each document. | Traceability and legal support through a complete record of who performed each action, what was done, and when. |
+| 6 | Automatically notify clients about documents that are approaching their expiration date or have already expired. | Proactive compliance through automatic expiration reminders. |
 
 ## Project Scope
 
@@ -127,20 +127,17 @@ The initial scope of the project focuses on developing an intelligent document m
 
 The project does not seek to eliminate human supervision entirely but to significantly reduce repetitive manual tasks through intelligent automation.
 
----
 
 ## Success Criteria
 
 The project will be considered successful if it achieves the following outcomes:
 
-- Significant reduction in manual document classification.
-- Faster document registration and retrieval.
-- Accurate organization of electronic contract records.
-- Reliable document traceability.
-- Improved operational efficiency.
-- Enhanced user experience for both internal and external users.
+1. Measurable reduction in the average time between receiving a document and making it available in the digital file.
+2. High percentage of documents classified automatically without the need for manual correction.
+3. Zero loss or misplacement of documents throughout the digital workflow.
+4. Active adoption of the external portal by third parties/clients for document submission.
+5. Reduction in requests for expired documents thanks to automatic reminders.
 
----
 
 ## Related Pages
 
