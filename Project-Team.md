@@ -10,7 +10,7 @@ The following table lists the project contributors, their institutional contact 
 
 | Photo | Full Name | Institutional Email | Project Role |
 | :---: | --------- | ------------------- | ------------ |
-| <img src="images/team/esteban-alvarez.jpg" alt="Esteban Alvarez Garcia" width="100"/> | Esteban Alvarez Garcia | ealvarezg4@eafit.edu.co | Scrum Master |
+| <img src="https://github.com/user-attachments/assets/a4d3a2b4-12ab-4e6d-b79f-f56df9c9e6eb" alt="Esteban Alvarez Garcia" width="100"/> | Esteban Alvarez Garcia | ealvarezg4@eafit.edu.co | Scrum Master |
 | <img src="https://github.com/user-attachments/assets/9c394676-6b36-4ec8-8f96-f8e8c906ac0f" alt="Isabella Bejarano López" width="100"/> | Isabella Bejarano López | ibejaranol@eafit.edu.co | Frontend Developer |
 | <img src="member-3.jpg" alt="Felipe Giraldo Neira" width="100"/> | Felipe Giraldo Neira | fgiraldon@eafit.edu.co | Software Architect |
 | <img src="member-4.jpg" alt="Santiago Sanchez Lara" width="100"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | QA Engineer |
