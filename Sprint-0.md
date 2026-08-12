@@ -131,7 +131,7 @@ This section documents the initial interface design of the Brevetto platform.
 
 ### Documentation
 
-- [[UI Prototype]]
+- [UI Prototype](UI-Prototype)
 - [Prototype Validation](Prototype-Validation)
 
 ### Deliverable Scope
