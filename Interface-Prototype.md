@@ -38,7 +38,9 @@ The interfaces are divided into two main perspectives:
 
 The complete interactive prototype is available through the following link:
 
-**[Open Brevetto Interactive Prototype](PROTOTYPE_LINK)**
+**[Open Brevetto Interactive Prototype](images/mockups/Mockup1_proyecto2.html)**
+
+This link points to the HTML mockup stored in the project, so it can be opened directly from the wiki or the repository.
 
 The prototype allows users to navigate through the proposed interfaces and interact with the main elements of the document management workflow.
 
