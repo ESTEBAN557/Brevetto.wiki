@@ -1,3 +1,5 @@
+[← Back to Sprint 0](Sprint-0)
+
 # Glossary
 
 ## Purpose
