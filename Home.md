@@ -75,8 +75,11 @@ Sprint 0 provides a centralized entry point to the product definition, requireme
 
 - [[Client Agreements]]
 - [[Meeting Minutes]]
-- [[Sprint Ceremonies]]
 
+
+- [[Client Agreements]]
+- [[Ceremony Evidence]]
+- [[Project Repositories]]
 ---
 
 ## Project Resources
