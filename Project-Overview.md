@@ -77,38 +77,41 @@ The proposed solution includes capabilities such as:
 
 The objective is to minimize manual intervention while maintaining human validation only when necessary.
 
----
+A document management platform with two differentiated interfaces based on the type of user:
+
+* **Administrative Portal (Coltebienes):** allows users to submit documents in batches with automatic classification (OCR/AI), access and manage files by contract, validate documents uploaded by clients, and review the audit history.
+* **Client Portal (Tenant Company):** allows each tenant to check the status of their required legal documents, upload or renew them, and receive automatic reminders before they expire.
+
+The system automatically classifies each incoming document, generates a filing number with the date, time, and user information, and stores it in the corresponding digital file. This minimizes manual intervention, limiting it to cases where the automatic classification does not have a sufficient confidence level.
+
+
 
 ## Project Objectives
 
 The primary objectives of Brevetto are:
 
-- Automate document classification and organization.
-- Reduce operational time required for document processing.
-- Minimize classification errors.
-- Centralize all contract-related documentation.
-- Improve accessibility to digital records.
-- Ensure complete document traceability.
-- Support both physical and digital document intake.
-- Maintain an up-to-date electronic record for every contract.
+1. Automate the classification and filing of incoming documents, both physical and digital.
+2. Consolidate the documents associated with each contract into a digital file, organized chronologically and by document type.
+3. Enable an external portal for third parties to submit documents directly, without relying on internal staff.
+4. Allow users to view, download, print, and filter documents within each file.
+5. Maintain complete traceability and audit records of all actions performed on each document.
+6. Automatically notify clients about documents that are approaching their expiration date or have already expired.
 
----
 
 ## Expected Benefits
 
 The implementation of Brevetto is expected to provide the following benefits:
 
-| Area | Expected Benefit |
-|------|------------------|
-| Productivity | Reduced manual effort during document processing |
-| Accuracy | Fewer document classification errors |
-| Accessibility | Faster document retrieval |
-| Traceability | Complete history of document operations |
-| Organization | Centralized electronic records |
-| Scalability | Improved handling of increasing document volumes |
-| Compliance | Better control over document lifecycle |
+## Objectives and Expected Benefits
 
----
+| # | Objective | Expected Benefit |
+|---|-----------|------------------|
+| 1 | Automate the classification and filing of incoming documents, both physical and digital. | Reduced operational time by eliminating manual document classification and filing. |
+| 2 | Consolidate the documents associated with each contract into a digital file, organized chronologically and by document type. | Always up-to-date files, readily available for immediate access and consultation. |
+| 3 | Enable an external portal for third parties to submit documents directly, without relying on internal staff. | Client self-service, reducing the need for clients to contact Coltebienes. |
+| 4 | Allow users to view, download, print, and filter documents within each file. | Faster and easier access to contract documentation. |
+| 5 | Maintain complete traceability and audit records of all actions performed on each document. | Traceability and legal support through a complete record of who performed each action, what was done, and when. |
+| 6 | Automatically notify clients about documents that are approaching their expiration date or have already expired. | Proactive compliance through automatic expiration reminders. |
 
 ## Project Scope
 
@@ -124,20 +127,17 @@ The initial scope of the project focuses on developing an intelligent document m
 
 The project does not seek to eliminate human supervision entirely but to significantly reduce repetitive manual tasks through intelligent automation.
 
----
 
 ## Success Criteria
 
 The project will be considered successful if it achieves the following outcomes:
 
-- Significant reduction in manual document classification.
-- Faster document registration and retrieval.
-- Accurate organization of electronic contract records.
-- Reliable document traceability.
-- Improved operational efficiency.
-- Enhanced user experience for both internal and external users.
+1. Measurable reduction in the average time between receiving a document and making it available in the digital file.
+2. High percentage of documents classified automatically without the need for manual correction.
+3. Zero loss or misplacement of documents throughout the digital workflow.
+4. Active adoption of the external portal by third parties/clients for document submission.
+5. Reduction in requests for expired documents thanks to automatic reminders.
 
----
 
 ## Related Pages
 
