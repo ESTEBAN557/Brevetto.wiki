@@ -38,7 +38,7 @@ The interfaces are divided into two main perspectives:
 
 The complete interactive prototype is available through the following link:
 
-**[Open Brevetto Interactive Prototype](images/mockups/Mockup1_proyecto2.html)**
+[Open Brevetto Interactive Prototype](https://github.com/user-attachments/files/30985303/Mockup1_proyecto2.html)
 
 This link points to the HTML mockup stored in the project, so it can be opened directly from the wiki or the repository.
 
