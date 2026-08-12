@@ -1,0 +1,23 @@
+# 4.4 Architecture Components & Stack
+
+- **Frontend (Internal Web & Portal)**:
+  - *Technology*: Next.js with TypeScript and React.
+  - *Purpose*: Provides reactive user interfaces, type safety, and optimized routing for both internal management and the public filing portal.
+- **Backend (REST API / GraphQL)**:
+  - *Technology*: Python using Django (Django REST Framework) + Celery.
+  - *Purpose*: Enables rapid relational domain modeling, API exposure, and background execution of heavy computational tasks.
+- **Relational Database**:
+  - *Technology*: PostgreSQL.
+  - *Purpose*: Guarantees referential integrity for complex domain relationships, filing sequence generation, and immutable audit trails.
+- **Message Broker & Task Queue**:
+  - *Technology*: Redis.
+  - *Purpose*: Manages asynchronous task distribution by queuing heavy processing workloads to Celery Workers.
+- **Object Storage**:
+  - *Technology*: AWS S3 (or MinIO for local/private environments).
+  - *Purpose*: Secure, scalable, and independent storage for heavy files (PDFs and images) without bottlenecking web and DB servers.
+- **Extraction & AI Engine**:
+  - *Technology*: Google Gemini API (Google AI Studio).
+  - *Purpose*: Multimodal processing, advanced OCR, and intelligent free-text categorization.
+- **Infrastructure & Containerization**:
+  - *Technology*: Docker & Docker Compose.
+  - *Purpose*: Containerizes frontend, backend, database, Redis, and workers, ensuring environment parity between development and production.
