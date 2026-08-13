@@ -1,5 +1,5 @@
 # Sprint 0
-- [Sprint 0](Sprint-0)
+ [Sprint 0](Sprint-0)
 
 # 1. General Project Information
 
