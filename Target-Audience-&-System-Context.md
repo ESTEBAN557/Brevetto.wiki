@@ -1,15 +1,112 @@
-# Primary Audience 1 — Coltebienes Administrative Staff (Document Managers)
+[← Back to Sprint 0](Sprint-0)
 
-* Employees responsible for currently receiving, scanning, and manually filing documents.
-* **Need:** Reduce the time spent on repetitive classification and filing tasks and have centralized visibility of all contracts.
-* **Technical level:** Basic to intermediate computer skills. Familiar with administrative processes but not necessarily with advanced digital tools.
+# Primary Audience
 
-# Primary Audience 2 — Tenant Companies (Coltebienes Clients)
+## Purpose
 
-* Companies or individuals renting warehouses or commercial spaces who are required to keep their legal documentation up to date (ID, Tax ID/RUT, Chamber of Commerce registration, insurance policies, etc.).
-* **Need:** Know at all times which documents they are required to submit, which documents have expired or are about to expire, and be able to upload or renew them without having to visit Coltebienes offices in person.
-* **Technical level:** Variable — the portal should be simple and intuitive, without assuming any technical knowledge.
+This page identifies the primary users and secondary stakeholders of the Brevetto platform, describing their roles, needs, technical level, and relationship with the system.
 
-# Secondary Audience
+Understanding the target audience helps define the system's usability requirements, access levels, and interaction flows.
 
-* Regulatory entities or third parties that send requests or communications that eventually become part of a digital file, even though they do not directly interact with the platform.
+---
+
+## Primary Users
+
+### Coltebienes Administrative Staff
+
+**Role**
+
+Coltebienes administrative staff are the employees responsible for managing documents associated with contracts and maintaining the corresponding digital records.
+
+**Responsibilities**
+
+- Receive physical and digital documents.
+- Scan physical documents.
+- Identify the contract or client associated with each document.
+- Classify documents.
+- Add documents to the corresponding digital record.
+- Manage and consult contract documentation.
+
+**Needs**
+
+The primary need of administrative staff is to reduce the time spent on repetitive document classification and filing activities.
+
+They also need centralized visibility of the documents and contracts managed through the platform.
+
+**Technical Level**
+
+Users are expected to have basic to intermediate computer skills. They are familiar with administrative processes but may not have experience with advanced digital tools.
+
+**Interaction with Brevetto**
+
+Administrative staff interact directly with the platform to register, process, classify, organize, and consult documents associated with contracts.
+
+---
+
+### Tenant Companies (Coltebienes Clients)
+
+**Role**
+
+Tenant companies or individuals are Coltebienes clients who rent warehouses or commercial spaces and are responsible for submitting and maintaining the documentation required for their contractual relationship.
+
+**Responsibilities**
+
+- Submit required documentation.
+- Keep their documentation up to date.
+- Renew documents when they expire or require updating.
+- Review the status of their submitted documentation.
+
+Examples of required documentation may include identification documents, Tax ID (RUT), Chamber of Commerce registration, and insurance policies.
+
+**Needs**
+
+Tenant companies need to know which documents they are required to submit, which documents have expired or are approaching expiration, and how to upload or renew documentation without having to visit Coltebienes offices in person.
+
+**Technical Level**
+
+Technical proficiency is expected to vary among users. The portal should therefore provide a simple and intuitive interface without assuming advanced technical knowledge.
+
+**Interaction with Brevetto**
+
+Tenant companies interact with the external web portal to submit and update documents associated with their contractual relationship.
+
+---
+
+## Secondary Stakeholders
+
+### Regulatory Entities and Third Parties
+
+**Role**
+
+Regulatory entities and other third parties may send requests, communications, or other documents related to Coltebienes contracts.
+
+**Relationship with Brevetto**
+
+Documents received from these entities may become part of the corresponding electronic record managed by Coltebienes.
+
+**Interaction with the Platform**
+
+These stakeholders do not directly interact with the Brevetto platform. Their documents are received and subsequently managed by Coltebienes administrative staff.
+
+---
+
+## Audience Summary
+
+| Audience | Type | Direct Interaction | Main Need |
+|---|---|---|---|
+| Coltebienes Administrative Staff | Primary User | Yes | Reduce manual document management and centralize contract documentation |
+| Tenant Companies | Primary User | Yes | Submit and maintain required documentation remotely |
+| Regulatory Entities and Third Parties | Secondary Stakeholder | No | Submit requests and communications that may become part of an electronic record |
+
+---
+
+## System Context
+
+Brevetto serves two main groups of direct users:
+
+1. **Internal users:** Coltebienes administrative staff who manage and process documents within the platform.
+2. **External users:** Tenant companies that submit and maintain their documentation through the web portal.
+
+Regulatory entities and other third parties are external stakeholders whose documents may enter the document management process but who do not directly use the platform.
+
+This distinction is relevant to the definition of user roles, access permissions, and interaction flows within the system.
