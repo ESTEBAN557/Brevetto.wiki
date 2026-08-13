@@ -138,15 +138,6 @@ The resulting requirements provide the functional basis for the user stories, pr
 
 They ensure that the proposed solution addresses the main limitations identified in the current manual document management process while supporting automated processing, organized electronic records, remote document submission, document consultation, and traceability.
 
----
 
-## Evidence
 
-The requirements elicitation process is supported by the project analysis and documentation used to define the Brevetto solution.
-
-The following evidence is included as part of the Sprint 0 requirements analysis:
-
-![Requirements Elicitation Evidence](https://github.com/user-attachments/assets/d42391e8-1e57-470d-8b0b-d97ef33a009a)
-
-<img width="1600" height="865" alt="0cd352a4-2059-4853-8bb0-bc6200de2186" src="https://github.com/user-attachments/assets/d42391e8-1e57-470d-8b0b-d97ef33a009a" />
 
