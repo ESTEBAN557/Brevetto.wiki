@@ -1,123 +1,237 @@
+[← Back to Sprint 0](Sprint-0)
+
 # Functional Requirements
 
-The functional requirements of the Brevetto platform are defined based on the current manual document management process and the objective of automating document intake, classification, storage, consultation, and traceability.
+## Purpose
 
-## 1. Automatic Document Classification
+The functional requirements of the Brevetto platform define the capabilities that the system shall provide to support document registration, processing, classification, electronic record management, document submission, consultation, renewal, and traceability.
 
-**FR-01 – Batch Document Scanning**
+These requirements are based on the current document management process, the defined product functionality, user needs, user interaction flows, and the product backlog.
+
+---
+
+## 1. Document Processing and Classification
+
+### FR-01 — Batch Document Scanning
+
 The system shall allow multiple physical documents to be scanned and processed in a single operation.
 
-**FR-02 – Document Data Extraction**
-The system shall extract relevant information from documents using technologies such as OCR, barcodes, QR codes, artificial intelligence, or predefined business rules.
+### FR-02 — Document Data Extraction
 
-**FR-03 – Contract and Client Identification**
-The system shall automatically identify the client or contract associated with each document based on the information extracted from the document.
+The system shall extract relevant information from documents using available mechanisms such as OCR, barcodes, QR codes, artificial intelligence, or predefined business rules.
 
-**FR-04 – Automatic Document Classification**
-The system shall classify each document according to its document type and associated client or contract.
+### FR-03 — Contract and Client Identification
 
-**FR-05 – Automatic Document Assignment**
-The system shall automatically assign and store each document in the corresponding digital contract file.
+The system shall identify the client or contract associated with each document based on the information available in the document.
 
-**FR-06 – Manual Validation**
-The system shall allow an authorized user to review and validate documents when the automatic classification or contract identification cannot be performed with sufficient confidence.
+### FR-04 — Automatic Document Classification
 
-## 2. Digital Contract File Management
+The system shall classify each document according to its document type and associated contract or client.
 
-**FR-07 – Digital Contract File Creation**
-The system shall provide a digital file for each contract containing all documents associated with that contract.
+### FR-05 — Automatic Document Association
 
-**FR-08 – Document Organization**
-The system shall organize documents within each contract file chronologically and by document type.
+The system shall associate each classified document with the corresponding electronic record when sufficient information is available.
 
-**FR-09 – Document Storage**
-The system shall securely store digital documents and maintain their association with the corresponding contract and client.
+### FR-06 — Minimal Validation
 
-**FR-10 – Document Viewing**
-The system shall allow authorized users to view documents contained within a contract's digital file.
+The system shall allow an authorized user to review and validate a document when automatic classification or contract identification cannot be completed with sufficient confidence.
 
-**FR-11 – Document Download**
-The system shall allow authorized users to download documents from the digital contract file.
+### FR-07 — Classification Confidence Score
 
-**FR-12 – Document Printing**
-The system shall allow authorized users to print documents from the digital contract file.
+The system shall provide a classification confidence score indicating the confidence level associated with an automatic classification result.
 
-## 3. Document Radication
+---
 
-**FR-13 – Automatic Radication Number**
-The system shall automatically generate a unique radication number for each document received.
+## 2. Electronic Record Management
 
-**FR-14 – Radication Registration**
-The system shall record the date, time, user, document information, and associated contract or client when a document is radicated.
+### FR-08 — Electronic Record Creation
 
-**FR-15 – Physical Document Radication**
-The system shall allow documents received physically to be registered and incorporated into the digital document management process.
+The system shall provide an electronic record for each contract containing the documents associated with that contract.
 
-**FR-16 – Digital Document Radication**
-The system shall allow digitally received documents to be registered and radicated in the system.
+### FR-09 — Document Organization
+
+The system shall organize documents within each electronic record chronologically and by document type.
+
+### FR-10 — Document Storage
+
+The system shall store digital documents and maintain their association with the corresponding contract and client.
+
+### FR-11 — Document Viewing
+
+The system shall allow authorized users to view documents contained within an electronic record.
+
+### FR-12 — Document Download
+
+The system shall allow authorized users to download documents from an electronic record.
+
+### FR-13 — Document Printing
+
+The system shall allow authorized users to print documents from an electronic record.
+
+---
+
+## 3. Document Registration
+
+### FR-14 — Registration Number Generation
+
+The system shall automatically generate a unique registration number for each document received.
+
+### FR-15 — Registration Information
+
+The system shall record the date, time, user, document information, and associated contract or client when a document is registered.
+
+### FR-16 — Physical Document Registration
+
+The system shall allow documents received in physical form to be registered and incorporated into the digital document management process.
+
+### FR-17 — Digital Document Registration
+
+The system shall allow digitally received documents to be registered in the system.
+
+---
 
 ## 4. Web-Based Document Submission
 
-**FR-17 – External Document Upload**
-The system shall provide a web portal through which authorized external users can upload documents directly to the platform.
+### FR-18 — External Document Upload
 
-**FR-18 – Contract Association During Upload**
-The system shall allow external users to associate an uploaded document with the corresponding contract.
+The system shall provide a web portal through which external users can upload documents directly to the platform.
 
-**FR-19 – Web Document Validation**
-The system shall validate documents submitted through the web portal before incorporating them into the corresponding digital contract file.
+### FR-19 — Contract Association During Submission
+
+The system shall allow external users to associate a submitted document with the corresponding contract.
+
+### FR-20 — Submission Validation
+
+The system shall validate documents submitted through the web portal before incorporating them into the corresponding electronic record.
+
+### FR-21 — Submission Confirmation
+
+The system shall provide confirmation after a document has been successfully submitted through the external portal.
+
+---
 
 ## 5. Document Search and Consultation
 
-**FR-20 – Contract Search**
-The system shall allow users to search for digital contract files using the contract number.
+### FR-22 — Contract Search
 
-**FR-21 – Client Search**
-The system shall allow users to search for digital contract files using client information.
+The system shall allow users to search for electronic records using the contract number.
 
-**FR-22 – Advanced Document Search**
-The system shall allow users to search for documents using additional available criteria and metadata.
+### FR-23 — Client Search
 
-**FR-23 – Document Filtering**
-The system shall allow users to filter documents within a contract file by document type and other relevant criteria.
+The system shall allow users to search for electronic records using client information.
 
-**FR-24 – Document History Consultation**
-The system shall allow authorized users to consult the complete history of a contract file and its associated documents.
+### FR-24 — Document Search
 
-## 6. Traceability and Audit
+The system shall allow users to search for documents using available document information and metadata.
 
-**FR-25 – Document Traceability**
-The system shall maintain a record of the actions performed on each document throughout its lifecycle.
+### FR-25 — Document Filtering
 
-**FR-26 – User Activity Registration**
-The system shall record which user performed each relevant action on a document.
+The system shall allow users to filter documents within an electronic record by document type and other available criteria.
 
-**FR-27 – Date and Time Registration**
+### FR-26 — Document Details
+
+The system shall allow authorized users to view the details and metadata associated with a document.
+
+### FR-27 — Electronic Record History
+
+The system shall allow authorized users to consult the history of an electronic record and its associated documents.
+
+---
+
+## 6. Document Status and Renewal
+
+### FR-28 — Document Status
+
+The system shall allow authorized users to view the current status of required documents.
+
+### FR-29 — Expiration Information
+
+The system shall provide information about documents that are valid, approaching expiration, or expired when expiration information is available.
+
+### FR-30 — Document Renewal
+
+The system shall allow external users to submit a new document when an existing document requires renewal or replacement.
+
+### FR-31 — Renewal Validation
+
+The system shall allow Coltebienes administrative staff to review documents submitted for renewal before they become part of the corresponding electronic record.
+
+---
+
+## 7. Traceability and Audit
+
+### FR-32 — Document Traceability
+
+The system shall maintain a record of relevant actions performed on each document throughout its lifecycle.
+
+### FR-33 — User Activity Registration
+
+The system shall record the user responsible for each relevant document operation.
+
+### FR-34 — Date and Time Registration
+
 The system shall record the date and time associated with relevant document operations.
 
-**FR-28 – Modification History**
+### FR-35 — Modification History
+
 The system shall maintain a history of modifications made to documents and their associated information.
 
-**FR-29 – Document Versioning**
+### FR-36 — Document Versioning
+
 The system shall maintain different versions of a document when the document is modified or replaced.
 
-**FR-30 – Consultation History**
+### FR-37 — Consultation History
+
 The system shall record relevant document consultation or access events for auditing purposes.
 
-## 7. Process Integration
+### FR-38 — Audit History
 
-**FR-31 – End-to-End Document Processing**
-The system shall support the complete document management process, from document reception and radication through classification, storage, consultation, and auditing.
+The system shall allow authorized users to consult the chronological history of relevant actions performed on documents and electronic records.
 
-**FR-32 – Automated Workflow**
-The system shall minimize manual intervention by automatically processing, classifying, associating, and storing documents whenever sufficient information is available.
+---
 
-**FR-33 – Exception Handling**
-The system shall identify documents that cannot be automatically classified or associated and send them for manual review.
+## 8. Access Control
 
-## Summary
+### FR-39 — Role-Based Access Control
 
-These functional requirements address the main problems identified in the current manual process. The proposed platform will automate document reception, data extraction, classification, contract association, radication, storage, consultation, and auditing.
+The system shall restrict access to functionality and information according to the user's assigned role.
 
-The system will therefore reduce manual intervention, minimize classification errors, improve document traceability, and ensure that each contract's digital file remains organized, complete, and up to date.
+### FR-40 — Authorized Document Access
 
+The system shall allow users to access only the documents and functionality permitted by their assigned role.
+
+---
+
+## 9. Automated Processing and Exception Handling
+
+### FR-41 — Automated Document Workflow
+
+The system shall automatically process, classify, associate, and store documents when sufficient information is available.
+
+### FR-42 — Classification Exception Handling
+
+The system shall identify documents that cannot be automatically classified or associated with sufficient confidence.
+
+### FR-43 — Manual Review
+
+The system shall route documents requiring human intervention to an authorized user for review.
+
+---
+
+## Requirements Summary
+
+The functional requirements define the main capabilities required by Brevetto to support the transition from the current manual document management process to an automated document management platform.
+
+The requirements cover:
+
+- Document processing and classification.
+- Electronic record management.
+- Document registration.
+- Web-based document submission.
+- Document search and consultation.
+- Document status and renewal.
+- Traceability and audit.
+- Role-based access control.
+- Automated processing and exception handling.
+
+These requirements provide the functional basis for the user stories, product backlog, user interaction flows, and subsequent system design.
