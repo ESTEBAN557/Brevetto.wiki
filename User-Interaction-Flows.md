@@ -115,3 +115,11 @@ These relationships show how documents submitted through external interactions c
 They also show how documents renewed by tenant companies can require subsequent validation by Coltebienes administrative staff.
 
 ---
+
+## Interaction Summary
+
+| Flow | Primary Actor | Main Interaction | Result |
+|---|---|---|---|
+| Flow 1 | Coltebienes Administrative Staff | Register, classify, validate, and associate documents | Document becomes part of the corresponding electronic record |
+| Flow 2 | Tenant Companies | Consult, download, and renew documents | Renewed document is submitted for Coltebienes validation |
+| Flow 3 | External Users / Third Parties | Submit a document through the external portal | Document receives a registration number as confirmation |
