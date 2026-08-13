@@ -16,7 +16,7 @@ Understanding the target audience helps define the system's usability requiremen
 
 **Role**
 
-Coltebienes administrative staff are the employees responsible for managing documents associated with contracts and maintaining the corresponding digital records.
+Coltebienes administrative staff are the employees responsible for managing documents associated with contracts and maintaining the corresponding electronic records.
 
 **Responsibilities**
 
@@ -24,7 +24,7 @@ Coltebienes administrative staff are the employees responsible for managing docu
 - Scan physical documents.
 - Identify the contract or client associated with each document.
 - Classify documents.
-- Add documents to the corresponding digital record.
+- Add documents to the corresponding electronic record.
 - Manage and consult contract documentation.
 
 **Needs**
@@ -110,3 +110,25 @@ Brevetto serves two main groups of direct users:
 Regulatory entities and other third parties are external stakeholders whose documents may enter the document management process but who do not directly use the platform.
 
 This distinction is relevant to the definition of user roles, access permissions, and interaction flows within the system.
+
+---
+
+## Context Diagram
+
+```mermaid
+flowchart LR
+
+    Admin["Coltebienes Administrative Staff<br/>Internal Users"]
+    Client["Tenant Companies<br/>External Users"]
+
+    Brevetto["BREVETTO<br/>Intelligent Document Management Platform"]
+
+    Admin -->|"Register, classify,<br/>manage and consult documents"| Brevetto
+    Brevetto -->|"Document information,<br/>classification results and records"| Admin
+
+    Client -->|"Submit and update<br/>contract documents"| Brevetto
+    Brevetto -->|"Document status,<br/>details and records"| Client
+
+    ThirdParty["Regulatory Entities and Third Parties<br/>Secondary Stakeholders"]
+
+    ThirdParty -.->|"Documents and communications<br/>may become part of an electronic record"| Admin
