@@ -6,7 +6,7 @@
 
 This page documents the initial validation of the Brevetto interactive prototype.
 
-The purpose of the validation was to verify that the proposed interfaces, navigation, and main user interactions are understandable and that the prototype represents the expected document management workflow.
+The purpose of the validation was to verify that the proposed interfaces, navigation, and main user interactions are understandable and aligned with the expected document management workflow.
 
 The validation covers the main interactions available in the prototype from the client, administrative, and external user perspectives.
 
@@ -22,7 +22,7 @@ The validation covers the main interactions available in the prototype from the 
 | Participants | Brevetto project team and project stakeholders |
 | Prototype Version | Initial interactive prototype |
 | Validation Method | Interactive prototype testing |
-| Result | Accepted |
+| Result | Accepted with changes |
 
 ---
 
@@ -51,6 +51,10 @@ The prototype allows the user to access the corresponding client or administrati
 
 **Observed Result:**  
 The login interaction correctly represents the two available user perspectives: Administrative User and Client User.
+
+During validation, the **"¿No tienes cuenta? Regístrate aquí"** option was identified as unnecessary because the current prototype does not define a self-registration process for users.
+
+The registration option was therefore removed from the login interface.
 
 **Status:**  
 Passed
@@ -372,7 +376,7 @@ The administrator is on the document filing interface.
 3. Review the documents submitted for processing.
 
 **Expected Result:**  
-The interface allows multiple scanned or digital documents to be submitted in a single batch, with support for up to 50 documents per batch.
+The interface allows multiple scanned or digital documents to be submitted in a single batch.
 
 **Observed Result:**  
 The prototype represents the bulk document filing process and supports the submission of multiple documents.
@@ -525,6 +529,7 @@ The following observations were identified:
 - The external portal provides a direct mechanism for submitting documents without requiring internal staff to receive them manually.
 - The client validation interface centralizes document status management and renewal actions.
 - Automatic reminders reduce the need for administrators to manually monitor document expiration dates.
+- The login interface initially included a self-registration option that was not supported by the defined user access model. The **"¿No tienes cuenta? Regístrate aquí"** option was therefore removed.
 
 ---
 
@@ -532,19 +537,21 @@ The following observations were identified:
 
 ### User Acceptance
 
-**Status:** Accepted
+**Status:** Accepted with changes
 
-The proposed interface and main interactions were accepted based on the validation of the prototype workflows.
+The proposed interface and main interactions were accepted after applying the changes identified during prototype validation.
 
 The prototype was considered sufficient to represent the main document management processes required for the initial scope.
 
 ### Required Changes
 
-No additional changes were identified as blocking issues during the initial validation session.
+The following change was identified during validation:
+
+- Remove the **"¿No tienes cuenta? Regístrate aquí"** option from the login interface because the current prototype does not define a self-registration workflow.
+
+The change was applied to maintain consistency between the login interface, defined user roles, and current prototype scope.
 
 > No additional blocking changes were identified during the initial validation session.
-
-Future interface adjustments may be introduced during subsequent development or prototype refinement.
 
 ---
 
@@ -552,7 +559,7 @@ Future interface adjustments may be introduced during subsequent development or 
 
 | Test Case | Result | Observation |
 |---|---|---|
-| TC-001 | Passed | User access and user type selection are represented. |
+| TC-001 | Passed | User access and user type selection are represented. The unnecessary self-registration option was identified and removed. |
 | TC-002 | Passed | Client document status and expiration information are displayed. |
 | TC-003 | Passed | Document details are available for consultation. |
 | TC-004 | Passed | Document renewal interaction is available. |
@@ -619,6 +626,8 @@ The validation confirmed that the prototype provides a coherent representation o
 - Automatic document expiration reminders.
 - Document traceability and audit history.
 
-Based on the validation results, the prototype was **accepted for the current Sprint 0 scope**.
+One adjustment was identified and applied during validation: the removal of the self-registration option from the login interface, as this interaction is not part of the current Brevetto user access model.
+
+Based on the validation results and the applied adjustment, the prototype was **accepted with changes for the current Sprint 0 scope**.
 
 The validated prototype provides the initial interface and workflow reference for the subsequent implementation and development activities.
