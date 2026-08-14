@@ -40,4 +40,3 @@
 
 - [Client Agreements](Client-Agreements)
 - [Ceremony Evidence](Ceremony-Evidence)
-- [Project Repositories](Project-Repositories)
