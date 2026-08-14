@@ -1,3 +1,4 @@
+
 [← Back to Sprint 0](Sprint-0)
 
 # Project Team
@@ -16,7 +17,7 @@ The following table lists the project contributors, their institutional contact 
 | <img src="https://github.com/user-attachments/assets/9c394676-6b36-4ec8-8f96-f8e8c906ac0f" alt="Isabella Bejarano López" width="100"/> | Isabella Bejarano López | ibejaranol@eafit.edu.co | Frontend Developer |
 | <img src="https://github.com/user-attachments/assets/e0d7835c-33a0-4ed4-b468-d2180865ce9f" alt="Felipe Giraldo Neira" width="100"/> | Felipe Giraldo Neira | fgiraldon@eafit.edu.co | Software Architect |
 | <img src="https://github.com/user-attachments/assets/6a2e5b55-2f9e-4153-bfed-611462b7f520" alt="Santiago Sanchez Lara" width="100"/> | Santiago Sanchez Lara | ssanchezl3@eafit.edu.co | QA Engineer |
-| <img src="member-5.jpg" alt="Juan David Ortiz Moncada" width="100"/> | Juan David Ortiz Moncada | jdortizm@eafit.edu.co | Backend Developer |
+| <img src="https://github.com/user-attachments/assets/c0e92580-d39b-40e1-85d1-969a6246b6c1" alt="Juan David Ortiz Moncada" width="100"/> | Juan David Ortiz Moncada | jdortizm@eafit.edu.co | Backend Developer |
 
 ## Role Responsibilities
 
