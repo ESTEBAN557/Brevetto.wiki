@@ -1,4 +1,14 @@
-# 4.5 Component Diagram & System Workflows
+[← Back to Sprint 0](Sprint-0)
+
+# Component Diagram & System Workflows
+
+## Purpose
+
+This page describes the main architectural components of the Brevetto platform and the workflows that define how documents are received, processed, classified, stored, and associated with their corresponding digital records.
+
+The diagrams illustrate the interaction between the frontend, backend, asynchronous processing components, persistence services, object storage, and AI services.
+
+---
 
 ## System Architecture Diagram
 
@@ -40,6 +50,8 @@ A **decoupled, service-oriented architecture** is implemented:
 ---
 
 ## Document Processing Workflow Diagram
+
+The following workflow represents the processing of a document from reception through classification, human validation, association with the corresponding digital record, and audit registration.
 
 ```mermaid
 flowchart TD
