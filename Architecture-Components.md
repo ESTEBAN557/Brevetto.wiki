@@ -1,4 +1,13 @@
-# 4.4 Architecture Components & Stack
+[← Back to Sprint 0](Sprint-0)
+
+# Architecture Components & Stack
+
+## Purpose
+
+This page defines the main architectural components of the Brevetto platform, the technologies selected for each component, and their intended purpose within the system.
+
+---
+
 
 - **Frontend (Internal Web & Portal)**:
   - *Technology*: Next.js with TypeScript and React.
@@ -21,3 +30,16 @@
 - **Infrastructure & Containerization**:
   - *Technology*: Docker & Docker Compose.
   - *Purpose*: Containerizes frontend, backend, database, Redis, and workers, ensuring environment parity between development and production.
+
+
+## Architecture Stack Summary
+
+| Component | Technology | Main Purpose |
+|---|---|---|
+| Frontend | Next.js, TypeScript, React | Internal management and public filing interfaces |
+| Backend | Python, Django, Django REST Framework, Celery | API, domain modeling, and background processing |
+| Relational Database | PostgreSQL | Relational data integrity, filing sequences, and audit trails |
+| Message Broker & Task Queue | Redis | Asynchronous task distribution |
+| Object Storage | AWS S3 / MinIO | Scalable storage for PDFs and images |
+| Extraction & AI Engine | Google Gemini API (Google AI Studio) | Multimodal processing, OCR, and categorization |
+| Infrastructure & Containerization | Docker & Docker Compose | Environment consistency and service containerization |
