@@ -1,4 +1,12 @@
-# 4.3 Domain Model
+# Domain Model
+
+## Purpose
+
+The domain model defines the main business entities involved in the Brevetto platform and the relationships between them.
+
+These entities represent the core concepts required to manage users, clients, contracts, document records, documents, document types, filing information, and audit history.
+
+---
 
 ## Core Business Entities
 - **User**: Manages access, permissions, and roles.
