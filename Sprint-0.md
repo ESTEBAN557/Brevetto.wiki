@@ -154,7 +154,6 @@ Sprint 0 also includes supporting evidence generated throughout the project acti
 
 - [Client Agreements](Client-Agreements)
 - [Ceremony Evidence](Ceremony-Evidence)
-- [Project Repositories](Project-Repositories)
 
 ### Deliverable Scope
 
