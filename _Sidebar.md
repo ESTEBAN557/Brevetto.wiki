@@ -1,44 +1,43 @@
 # Sprint 0
  [Sprint 0](Sprint-0)
 
-# 1. General Project Information
-
-- [Project Overview](Project-Overview)
-- [Project Team](Project-Team)
-- [Target Audience & System Context](Target-Audience-&-System-Context)
-- [User Interaction Flows](User-Interaction-Flows)
-- [Glossary](Glossary)
-
-# 2. Needs Determination
-
-- [Requirements Elicitation](Requirements-Elicitation)
-- [Functional Requirements](Functional-Requirements)
-- [Competitive Analysis](Competitive-Analysis)
-
-# 3. User Story Mapping and Product Backlog
-
-- [User Story Mapping](User-Story-Mapping)
-- [Product Backlog](Product-Backlog)
-- [Sprint 1 Planning](Sprint-1-Planning)
-
-# 4. Architecture Design
-
-- [MVP Scope](MVP-Scope)
-- [Quality Attributes](Quality-Attributes)
-- [Domain Model](Domain-Model)
-- [Architecture Components](Architecture-Components)
-- [Component Diagram](Component-Diagram)
-
-# 5. Interface Design
-
-- [UI Prototype](UI-Prototype)
-- [Prototype Validation](Prototype-Validation)
-
-
-
 
 # Sprint 1
- [Sprint 1](Sprint-1)
+[Sprint 1](Sprint-1)
+
+# 1. Business Case
+
+- [Business Description](Business-Description)
+- [Mission and Vision](Mission-and-Vision)
+- [Market Research](Market-Research)
+- [Market Segmentation](Market-Segmentation)
+- [Target Customers](Target-Customers)
+- [Product or Service Description](Product-or-Service-Description)
+- [Value Proposition](Value-Proposition)
+
+# 2. Test Cases
+
+- [Test Case Design](Test-Case-Design)
+- [Test Execution](Test-Execution)
+- [Bug Reports](Bug-Reports)
+
+# 3. Software Quality
+
+- [Naming Standards](Naming-Standards)
+- [Static Code Analysis](Static-Code-Analysis)
+- [Branching Strategy](Branching-Strategy)
+- [Continuous Integration](Continuous-Integration)
+- [Security Analysis](Security-Analysis)
+
+# 4. MVP Development
+
+- [Sprint 1 MVP](Sprint-1-MVP)
+
+# 5. Presentation
+
+- [Sprint Review](Sprint-Review)
+- [Sprint 1 Presentation](Sprint-1-Presentation)
+
 
 ## Project Management
 
