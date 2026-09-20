@@ -11,6 +11,12 @@ The objective is to maintain clear, predictable, and consistent naming across th
 These standards apply to source code, APIs, infrastructure, documentation, and other project artifacts where naming consistency is relevant.
 
 ---
+The standards below combine established conventions from the project's programming languages and frameworks with project-specific conventions defined
+to maintain consistency across the Brevetto codebase.
+
+External conventions are identified through the references at the end of this document. Project-specific conventions are considered internal development
+standards.
+
 
 ## Naming Principles
 
@@ -114,9 +120,11 @@ Global constants should only use `UPPER_SNAKE_CASE` when their value represents 
 
 ### Next.js Routes
 
-Next.js routes should use lowercase and descriptive path segments.
+Next.js uses file-system-based routing, where directories and special files define
+route segments. The project adopts lowercase, descriptive route segments as a
+project convention to maintain consistent and readable URLs.
 
-Example:
+Examples:
 
 ```text
 /documents
@@ -124,7 +132,12 @@ Example:
 /case-files
 ```
 
-Route names should describe the resource or functionality represented by the route and should avoid unnecessary abbreviations.
+Dynamic route segments follow the Next.js file-system convention, using square
+brackets for dynamic segments, for example:
+
+```text
+/documents/[id]
+```
 
 ---
 
@@ -326,6 +339,38 @@ The following table summarizes the main naming conventions used in the project:
 
 ## References
 
-The naming standards are based on the idiomatic conventions of the programming languages and frameworks used by the project.
+The naming standards defined in this document are based on official documentation
+and recognized coding conventions for the technologies used by the project.
 
-The selected approach is to follow the conventions of each technology rather than impose a single naming style across all components. This provides consistency within each technology while maintaining a common English domain vocabulary across the system.
+### Python
+
+- [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
+
+  Official Python style guide defining naming conventions for modules, functions,
+  variables, classes, constants, and other Python code elements.
+
+### Django
+
+- [Django Coding Style](https://docs.djangoproject.com/en/6.0/internals/contributing/writing-code/coding-style/)
+
+  Official Django coding guidelines. Django recommends following PEP 8 unless
+  otherwise specified and defines additional conventions for Django code.
+
+### TypeScript
+
+- [TypeScript Coding Guidelines](https://github.com/microsoft/TypeScript/wiki/Coding-guidelines)
+
+  Coding guidelines used by contributors to the TypeScript project, including
+  conventions for type, function, property, and variable names.
+
+### Next.js
+
+- [Next.js File-System Conventions – page.js](https://nextjs.org/docs/app/api-reference/file-conventions/page)
+
+  Official Next.js documentation describing the file-system conventions used
+  to define application routes.
+
+- [Next.js Dynamic Route Segments](https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes)
+
+  Official Next.js documentation describing the convention for dynamic route
+  segments using bracket notation.
