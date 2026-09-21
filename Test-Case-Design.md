@@ -17,8 +17,8 @@ The following user stories were selected for test design during Sprint 1:
 
 | User Story | Description | Test Cases |
 |------------|-------------|------------|
-| [US-001 — Generate Registration Number](https://github.com/users/ESTEBAN557/projects/1?pane=issue&itemId=224066647&issue=ESTEBAN557%7CBrevetto%7C1)| Automatically generate a unique registration number for registered documents. | TC-001, TC-002, TC-003, TC-004, TC-005 |
-| [US-002 — Upload Digital Document](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224080489&issue=ESTEBAN557%7CBrevetto%7C2) | ... | TC-XXX, TC-XXX |
+| [US-001 — Generate Registration Number](https://github.com/users/ESTEBAN557/projects/1?pane=issue&itemId=224066647&issue=ESTEBAN557%7CBrevetto%7C1)| Automatically generate a unique registration number for registered documents. | TC-001, TC-002, TC-003 |
+| [US-002 — Upload Digital Document](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224080489&issue=ESTEBAN557%7CBrevetto%7C2) | ... | TC-004, TC-005 |
 
 
 
