@@ -17,8 +17,22 @@ The following user stories were selected for test design during Sprint 1:
 
 | User Story | Description | Test Cases |
 |------------|-------------|------------|
-| [US-001 - Generate Registration Number](LINK) | Automatically generate a unique registration number for registered documents. | TC-001, TC-002, TC-003, TC-004, TC-005 |
-| [US-002 - ...](LINK) | ... | TC-XXX, TC-XXX |
+| [US-001 — Generate Registration Number](https://github.com/users/ESTEBAN557/projects/1?pane=issue&itemId=224066647&issue=ESTEBAN557%7CBrevetto%7C1)| Automatically generate a unique registration number for registered documents. | TC-001, TC-002, TC-003, TC-004, TC-005 |
+| [US-002 — Upload Digital Document](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224080489&issue=ESTEBAN557%7CBrevetto%7C2) | ... | TC-XXX, TC-XXX |
+
+
+
+| ID | User Story | Product Backlog Item |
+| --- | --- | --- |
+| US-001 | Generate Registration Number |  |
+| US-002 | Upload Digital Document |  |
+| US-004 | Create Document Record | [US-004 — Create Document Record](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224672370&issue=ESTEBAN557%7CBrevetto%7C4) |
+| US-005 | Capture Document Metadata | [US-005 — Capture Document Metadata](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224680537&issue=ESTEBAN557%7CBrevetto%7C5) |
+| US-006 | Record Registration Information | [US-006 — Record Registration Information](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224683357&issue=ESTEBAN557%7CBrevetto%7C6) |
+| US-007 | Update Document Metadata | [US-007 — Update Document Metadata](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224684821&issue=ESTEBAN557%7CBrevetto%7C7) |
+| US-008 | Create Contract Folder | [US-008 — Create Contract Folder](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=224746194&issue=ESTEBAN557%7CBrevetto%7C9) |
+| US-009 | Process Document Content | [US-009 — Process Document Content](https://github.com/users/ESTEBAN557/projects/1/views/1?pane=issue&itemId=225386208&issue=ESTEBAN557%7CBrevetto%7C10) |
+
 
 ## Test Case Design Criteria
 
