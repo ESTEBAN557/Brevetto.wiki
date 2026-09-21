@@ -203,8 +203,8 @@ Sprint 0
 │
 |── 6. Supporting Project Evidence
     ├── Client Agreements
-    ├── Ceremony Evidence
-    └── Project Repositories
+    └── Ceremony Evidence
+
 
 
 
