@@ -266,21 +266,28 @@ Additional configuration files may be introduced when required by the selected t
 
 ## 8. Current Status
 
-The frontend currently contains lint and build scripts in:
+The frontend contains lint, type-checking, and build scripts in:
 
 ```text
 apps/web/package.json
 ```
 
+The following local checks are now configured:
+
+- Ruff configuration in `pyproject.toml`.
+- mypy configuration in `pyproject.toml`.
+- pytest and pytest-django configuration in `pyproject.toml`.
+- Python development dependencies in `apps/api/requirements-dev.txt`.
+- ESLint configuration in `apps/web/.eslintrc.json`.
+- Frontend type-checking through `npm run typecheck`.
+
 The following items still need to be incorporated into the project:
 
-- Ruff configuration.
-- mypy configuration.
-- pytest configuration and automated execution.
 - CI pipeline configuration.
 - Docker Compose validation in CI.
+- Automated execution of the Python checks in CI.
 
-Until these tools and checks are fully automated, the criteria defined in this document serve as the expected Definition of Done for the corresponding backlog items.
+Until these checks are fully automated, they must be executed locally before opening a Pull Request and the results should be included as validation evidence.
 
 ---
 
