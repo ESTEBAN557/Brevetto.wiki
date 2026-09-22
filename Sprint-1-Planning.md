@@ -1,6 +1,7 @@
-[← Back to Sprint 0 ](Sprint-0)
+[← Back to Sprint 0](Sprint-0)
+[← Back to Sprint 1](Sprint-1)
 
-[← Previous: Product Backlog ](Product-Backlog) 
+[← Previous: Product Backlog](Product-Backlog) 
 
 # Sprint 1 Planning
 
