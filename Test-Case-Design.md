@@ -52,5 +52,5 @@ The Wiki provides the high-level documentation and navigation to the correspondi
 
 ## References
 
-- [Project Backlog](LINK)
+- [Product Backlog](https://github.com/users/ESTEBAN557/projects/1)
 - [Sprint 1 User Stories](LINK)
