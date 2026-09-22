@@ -24,65 +24,7 @@ The documentation produced for the initial product definition is organized under
 
 Sprint 0 provides a centralized entry point to the product definition, requirements, planning, architecture, interface design, supporting evidence, and presentation materials.
 
----
-
-# Documentation Structure
-
-## Product
-
-- [[Project Overview]]
-- [[Project Team]]
-- [[Target Audience & System Context]]
-- [[User Interaction Flows]]
-- [[Glossary]]
-
----
-
-## Requirements
-
-- [[Requirements Elicitation]]
-- [[Functional Requirements]]
-- [[Competitive Analysis]]
-
----
-
-## Planning
-
-- [[User Story Mapping]]
-- [[Product Backlog]]
-- [[Sprint 1 Planning]]
-
----
-
-## Architecture
-
-- [[MVP Scope]]
-- [[Quality Attributes]]
-- [[Domain Model]]
-- [[Architecture Components]]
-- [[Component Diagram]]
-
----
-
-## Design
-
-- [[UI Prototype]]
-- [[Prototype Validation]]
-
----
-
-## Project Management
-
-- [[Client Agreements]]
-- [[Ceremony Evidence]]
----
-
-## Project Resources
-
-- Meeting Minutes
-- Sprint Ceremonies
-- Client Agreements
-- References
+**[Go to Sprint 1 →](Sprint-1)**
 
 ---
 
