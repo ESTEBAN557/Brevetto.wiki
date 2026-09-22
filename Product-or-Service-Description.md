@@ -12,42 +12,45 @@ classification, and filing** of the documents attached to those contracts
 
 ## Key Features and Functionalities
 
-### 1. Automated Filing with Unique Registration Numbers
-Every document receives a unique, non-repeating filing number in the format
-`RAD-YYYYMMDD-XXXXXX`, generated **atomically** to prevent collisions even under
-high concurrency.
+### 1. Filing with Unique, Atomic Registration Numbers
+Every document receives a filing number in the format `RAD-YYYYMMDD-XXXXXX`,
+generated **atomically** (database transaction + row lock via `SELECT ... FOR
+UPDATE`). This guarantees the number is **never repeated**, even when many users
+file documents at the same time.
 
 ### 2. AI-Assisted Extraction and Classification (Google Gemini)
-A multimodal engine (Google Gemini API) reads the content of each document
-(OCR + classification), suggests the document type and the contract it belongs to,
-and returns a `confidence_score`.
+A multimodal engine reads each document (OCR + classification), suggests the
+document type, and **automatically resolves the contract in two steps**: first by
+exact contract number, and if that fails, by the client's identification number
+linked to a single active contract.
 
-### 3. Human-in-the-Loop (HITL) Review
-Classification is **never fully automated**. When the AI confidence is below
-**0.85** or the contract association is ambiguous, the document is flagged for
-**manual review** in a split-screen interface (PDF viewer + AI suggestions +
-validation form).
+### 3. Human-in-the-Loop (HITL) with Clear Criteria
+A document is archived automatically **only when the AI confidence is ≥ 0.85 AND
+the contract was resolved without ambiguity**. In any other case it is sent to
+manual review, stating the exact reason: low confidence, ambiguous contract, or
+contract not found.
 
-### 4. Asynchronous Processing (Guaranteed Performance)
-Uploading, scanning, and AI analysis run in the background via **Celery + Redis**,
-ensuring API responses stay under **2 seconds**. The pipeline is resilient: it
-retries on failure and re-queues stalled documents.
+### 4. Asynchronous Processing
+Uploading, scanning, and AI analysis run in the background (Celery + Redis),
+keeping API responses under **2 seconds**. The pipeline retries on failure and
+re-queues stalled documents.
 
-### 5. Immutable Traceability / Audit Trail
-Every creation, modification, view, download, or classification generates an entry
-in an `AuditLog` ledger that is **append-only** (insert only; no updates or
-deletes allowed), ensuring full auditability.
+### 5. Reinforced Immutable Audit Trail
+Every action (upload, classification, validation, view, download) is recorded in
+an **append-only** `AuditLog` ledger, protected on three layers: at the
+application level, at the bulk-query level, and with **PostgreSQL triggers**. Each
+entry stores the user, IP address, browser, timestamp, and details.
 
 ### 6. Dual Access Portals
-- **Administrative Portal:** real-time ingestion inbox, AI-assisted classification,
+- **Administrative Portal:** real-time ingestion inbox, split-screen validation,
   digital contract file explorer, and audit inspector.
-- **Public Client / Tenant Portal:** an external web form where tenants validate
-  their contract (contract + NIT/tax ID), file documents linked to their active
-  lease contract, and instantly download/print a filing receipt.
+- **Public Tenant Portal:** with **reinforced security** — signed session tokens
+  with expiration, protection against contract enumeration, and a **digitally
+  signed, verifiable filing receipt**.
 
-### 7. Secure Document Storage
-Files are stored in S3-compatible object storage (AWS S3 / MinIO) and accessed
-through temporary **pre-signed URLs** (15 min), logging every view or download.
+### 7. Expiration Alerts
+The system identifies expired or soon-to-expire documents (e.g. insurance
+policies), directly supporting contract management.
 
 ---
 
@@ -57,11 +60,11 @@ Currently at Coltebienes, handling attachments is **100% manual**: documents are
 printed, scanned, manually reviewed to guess the client/contract, copied to a
 digital folder, and physically archived. This creates three concrete pains:
 
-| Identified Pain (Current Situation)        | How Brevetto Solves It                                                                 |
-| :----------------------------------------- | :------------------------------------------------------------------------------------- |
-| **40% of operational time lost** on manual tasks | Automates ingestion, extraction, and classification with AI + asynchronous processing |
-| **15–22% misclassification rate**          | AI-assisted classification with a confidence threshold and human review (HITL)         |
-| **0% immutable auditability**              | Append-only `AuditLog` ledger that records every action on every document              |
+| Identified Pain (Current Situation)              | How Brevetto Solves It                                                                          |
+| :----------------------------------------------- | :---------------------------------------------------------------------------------------------- |
+| **40% of operational time lost** on manual tasks | Automates ingestion, extraction, and classification with AI + asynchronous processing           |
+| **15–22% misclassification rate**                | AI with a confidence threshold + smart contract resolution + human review for uncertain cases   |
+| **0% immutable auditability**                    | Append-only `AuditLog` ledger reinforced with database triggers                                 |
 
 ---
 
@@ -70,3 +73,4 @@ digital folder, and physically archived. This creates three concrete pains:
 - [Value Proposition](Value-Proposition)
 - [Target Customers](Target-Customers)
 - [Business Description](Business-Description)
+
