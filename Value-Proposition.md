@@ -10,20 +10,20 @@
 
 ## Key Benefits for the Client
 
-- **Operational time savings** — dramatically reduces the 40% of time lost on
-  manual filing, review, and archiving.
-- **Higher accuracy** — lowers the classification error rate (15–22%) by combining
-  AI with human validation for low-confidence cases.
-- **Trust and compliance** — full, immutable traceability of every document
-  (who, what, and when), essential for legal and contractual audits.
-- **Fast response times** — sub-2-second API thanks to background processing,
-  without blocking the user.
-- **Tenant self-service** — the public portal lets tenants file documents
-  themselves and get an instant receipt, offloading work from Coltebienes staff.
-- **Guaranteed human control (HITL)** — the AI assists, but ambiguous decisions
-  always go through a person, avoiding costly automatic errors.
-- **Centralized digital file** — all documents for each contract are organized and
-  searchable in one place, replacing scattered physical and digital folders.
+- **Operational time savings** — reduces the 40% of time lost on manual filing,
+  review, and archiving.
+- **Higher accuracy** — AI + human validation lower the 15–22% classification
+  error rate.
+- **Trust and compliance** — immutable traceability reinforced with database
+  triggers and digitally signed receipts, essential for legal and contractual
+  audits.
+- **Fast response times** — sub-2-second API thanks to background processing.
+- **Secure tenant self-service** — public portal with signed tokens and
+  anti-enumeration protection.
+- **Guaranteed human control (HITL)** — with explicit review reasons
+  (low confidence, ambiguous contract, or contract not found).
+- **Proactive management** — alerts for soon-to-expire documents.
+- **Centralized digital file** — replaces scattered physical and digital folders.
 
 ---
 
@@ -32,3 +32,4 @@
 - [Product or Service Description](Product-or-Service-Description)
 - [Business Description](Business-Description)
 - [Mission and Vision](Mission-and-Vision)
+
