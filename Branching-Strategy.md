@@ -16,6 +16,10 @@ Brevetto uses **GitHub Flow** as its branching strategy.
 
 The strategy is based on a stable `main` branch and short-lived branches created for specific development tasks.
 
+For the MVP, an increment can use one branch for the implementation and tests
+of a user story and a separate `docs/` branch for its execution evidence when
+that evidence is maintained as an independent deliverable.
+
 The following branch types are used:
 
 | Branch | Purpose | Example | 
@@ -106,6 +110,17 @@ docs/US-005-capture-document-metadata
 
 ```
 
+Test execution reports are documentation deliverables and may use the same
+branch type. Store them under `docs/test-results/` and associate them with the
+user story being reported.
+
+Example:
+
+```
+docs/US-001-test-execution-report
+docs/test-results/US-001_TEST_EXECUTION-REPORT.md
+```
+
 ### Chore Branches
 
 Chore branches are used for maintenance, tooling, configuration, or other changes that do not represent a new product feature.
@@ -146,6 +161,10 @@ The standard workflow for a development task is:
 
 Direct pushes to `main` are strictly prohibited.
 
+After a Pull Request is merged, delete both the remote branch and the local
+tracking branch unless the branch is intentionally retained for active work.
+The merged commit remains available through `main` and the Pull Request.
+
 ## Branch Lifecycle
 
 Branches should have a short lifecycle.
@@ -172,6 +191,37 @@ main
 ```
 
 Branches should not remain open longer than necessary because the strategy is intended to support small, frequent integrations.
+
+## Applied Project Sequence
+
+The initial Brevetto setup followed this sequence:
+
+| Order | Branch | Commit | Purpose | Result |
+|-------|--------|--------|---------|--------|
+| 1 | `chore/ARCH-001-bootstrap-project-architecture` | `chore: bootstrap project architecture (ARCH-001)` | Establish the executable repository structure and service configuration | Merged into `main` |
+| 2 | `docs/ARCH-002-project-documentation` | `docs: add project documentation and roadmap (ARCH-002)` | Add the README, changelog, and project documentation | Merged into `main` |
+| 3 | `feature/US-001-generate-registration-number` | `feat: generate unique registration numbers (US-001)` | Implement US-001 and its automated tests | Merged into `main` |
+| 4 | `docs/US-001-test-execution-report` | `docs: add US-001 test execution evidence` | Publish the test cases and execution evidence | Merged into `main` |
+
+This sequence is consistent with GitHub Flow: every change was made on a
+short-lived branch, integrated through a Pull Request, and merged into
+`main`. Documentation and test evidence were intentionally separated from the
+feature implementation because they have different review purposes.
+
+After the final Pull Request in an increment is merged, clean up the merged
+branches:
+
+```powershell
+git switch main
+git pull --ff-only origin main
+git branch -d docs/US-001-test-execution-report
+git push origin --delete docs/US-001-test-execution-report
+git fetch --prune
+```
+
+Apply the same cleanup to the merged feature, documentation, and chore
+branches. Use `git branch -D` only after confirming that the branch commits
+already exist in `origin/main`.
 
 ## Commit Strategy
 
