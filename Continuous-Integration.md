@@ -43,6 +43,10 @@ Continuous Integration
 
 The checks that are already available in the project and the checks planned for future phases are identified separately in this document.
 
+The repository is a monorepo with `frontend/` and `backend/` at the root. The
+Docker Compose definition is stored in `docker-compose.yml` at the repository
+root.
+
 ---
 
 ## 1. Frontend
@@ -50,7 +54,7 @@ The checks that are already available in the project and the checks planned for 
 The frontend is located in:
 
 ```text
-apps/web
+frontend
 ```
 
 The minimum CI pipeline for the frontend is:
@@ -58,7 +62,7 @@ The minimum CI pipeline for the frontend is:
 ```bash
 npm ci
 npm run lint
-npx tsc --noEmit
+npm exec tsc -- --noEmit
 npm run build
 ```
 
@@ -87,7 +91,7 @@ Linting errors must cause the corresponding CI job to fail.
 TypeScript type checking is performed without generating output:
 
 ```bash
-npx tsc --noEmit
+npm exec tsc -- --noEmit
 ```
 
 Type errors must cause the CI job to fail.
@@ -108,12 +112,12 @@ A build failure must cause the CI job to fail.
 
 The backend and worker are Python components of the monorepo.
 
-The initial backend validation is performed in a prepared Python environment. The minimum commands are:
+The backend is located in `backend/`. The initial validation can be executed
+from the repository root with:
 
 ```bash
-pip install -r apps/api/requirements.txt
-python apps/api/manage.py check
-python apps/api/manage.py test
+python -m pip install -r backend/requirements.txt
+python backend/manage.py check
 ```
 
 ### Django System Checks
@@ -121,33 +125,43 @@ python apps/api/manage.py test
 Django configuration and application consistency are validated with:
 
 ```bash
-python apps/api/manage.py check
+python backend/manage.py check
 ```
 
 This check must complete successfully before the Pull Request can be integrated.
 
 ### Backend Tests
 
-Backend tests are executed with:
+Backend tests are executed with `pytest`, using the repository configuration in
+`backend/pytest.ini`. For the current US-001 integration setup, PostgreSQL,
+Redis, and MinIO are started by Docker Compose and pytest runs in the backend
+container:
 
 ```bash
-python apps/api/manage.py test
+cp .env.example .env
+docker compose up -d db redis minio
+docker compose run --rm --entrypoint pytest backend -q
 ```
 
-The tests validate the behavior of the backend application.
+For a focused user-story run:
+
+```bash
+docker compose run --rm --entrypoint pytest backend apps/documents/tests/test_filing_sequence.py -q
+```
+
+The tests validate the behavior of the backend application and its database
+integration.
 
 ### Future Python Checks
 
 When the corresponding tools are incorporated into the project, CI must also execute:
 - **Ruff**
 - **mypy**
-- **pytest**
 
 These checks should cover the applicable Python code under:
 
 ```text
-apps/api
-apps/worker
+backend
 ```
 
 The implementation of these checks must follow the standards defined in the Static Code Analysis documentation.
@@ -159,12 +173,13 @@ The implementation of these checks must follow the standards defined in the Stat
 Infrastructure configuration is validated from:
 
 ```text
-infra
+docker-compose.yml
 ```
 
 The minimum infrastructure validation is:
 
 ```bash
+cp .env.example .env
 docker compose config
 ```
 
@@ -270,7 +285,8 @@ Frontend
 └── Build
 
 Backend
-└── manage.py check
+├── manage.py check
+└── Focused pytest execution
 
 Infrastructure
 └── docker compose config
@@ -281,8 +297,8 @@ The CI pipeline will be extended with:
 
 ```text
 Backend
-├── Test execution
-└── Test migrations
+├── Full pytest execution
+└── Test migration application
 ```
 
 This phase strengthens validation of backend behavior and database changes.
@@ -347,13 +363,14 @@ CI does not replace code review or functional validation. It provides an automat
 |---|---|---|
 | Frontend | `npm ci` | Initial |
 | Frontend | `npm run lint` | Initial |
-| Frontend | `npx tsc --noEmit` | Initial |
+| Frontend | `npm exec tsc -- --noEmit` | Initial |
 | Frontend | `npm run build` | Initial |
-| Backend | `manage.py check` | Initial |
-| Backend | `manage.py test` | Initial |
+| Backend | `python backend/manage.py check` | Initial |
+| Backend | Focused `pytest` for the active story | Initial |
+| Backend | Full `pytest` suite | Planned |
+| Backend | Test migration application | Planned |
 | Backend | Ruff | Planned |
 | Backend | mypy | Planned |
-| Backend / Worker | pytest | Planned |
 | Infrastructure | `docker compose config` | Initial |
 | Integration | API + PostgreSQL + Redis + Worker | Planned |
 | Deployment | Docker image scanning | Planned |
