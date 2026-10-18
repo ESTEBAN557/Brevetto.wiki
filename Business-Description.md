@@ -2,7 +2,7 @@
 
 > **Source labels:** **[Client]** = written answers from Coltebienes S.A.S. to the project questionnaire, October 2026 (C1, question number in parentheses). **[Internal]** = project wiki and backlog. **[External]** = external source. **[Own conclusion]** = team interpretation.
 >
-> ⚠️ Coltebienes authorized the use of its answers for academic purposes only and asked to review any publication that mentions the company before it is published.
+>  Coltebienes authorized the use of its answers for academic purposes only and asked to review any publication that mentions the company before it is published.
 
 ---
 
