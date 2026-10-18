@@ -1,6 +1,6 @@
 # Mission and Vision
 
-> **Source labels:** **[Client]** = written answers from Coltebienes S.A.S., October 2026 (C1). **[Internal]** = project wiki and backlog.
+> **Source labels:** **[Client]** = written answers from Coltebienes S.A.S., October 2026  **[Internal]** = project wiki and backlog.
 
 ---
 
@@ -11,8 +11,6 @@ Brevetto's mission and vision were built to support the client's own strategy. C
 > **Coltebienes' mission:** To consolidate its leadership in the real estate market for leasing, sale, and construction of industrial and commercial properties, offering clients an excellent business option that creates value and satisfaction for owners, tenants, employees, and partners.
 >
 > **Coltebienes' vision:** To strengthen collaboration within its team in order to lead the real estate sector and exceed users' expectations, offering effective and agile solutions that generate well-being and prosperity for clients, employees, and partners.
-
-*(Translated and summarized from the original Spanish text provided by the company.)*
 
 ---
 
