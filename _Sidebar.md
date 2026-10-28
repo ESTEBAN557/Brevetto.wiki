@@ -33,10 +33,6 @@
 
 - [Sprint 1 MVP](Sprint-1-MVP)
 
-# 5. Presentation
-
-- [Sprint Review](Sprint-Review)
-- [Sprint 1 Presentation](Sprint-1-Presentation)
 
 
 ## Project Management
