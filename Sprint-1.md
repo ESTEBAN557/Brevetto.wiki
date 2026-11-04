@@ -158,39 +158,7 @@ The development evaluation considers both functional compliance and technical de
 
 ---
 
-# 5. Presentation
-
-This section documents the presentations and sprint review activities associated with Sprint 1.
-
-The presentation provides evidence of the progress achieved during the sprint and communicates the main results to both the client and the professors.
-
-### Documentation
-
-- [Sprint Review](Sprint-Review)
-- [Sprint 1 Presentation](Sprint-1-Presentation)
-
-### Deliverable Scope
-
-This section covers:
-
-- Sprint goal.
-- Progress achieved during Sprint 1.
-- Completed functionality.
-- Pending work and technical or functional debt.
-- MVP demonstration.
-- Executive summary of the business case.
-- Summary of the test case design.
-- Evidence of test execution.
-- Analysis of test results.
-- Technical demonstration of software quality practices.
-
-The client presentation follows a conventional sprint review format focused on the sprint goal, progress, and pending elements.
-
-The professor presentation includes demonstrations and summaries related to the MVP development, business case, test cases, and software quality. :contentReference[oaicite:5]{index=5}
-
----
-
-# 6. Project Management
+# 5. Project Management
 
 This section contains the supporting project evidence generated throughout Sprint 1.
 
@@ -244,11 +212,7 @@ Sprint 1
 ├── 4. MVP Development
 │   └── Sprint 1 MVP
 │
-├── 5. Presentation
-│   ├── Sprint Review
-│   └── Sprint 1 Presentation
-│
-└── 6. Project Management
+└── 5. Project Management
     ├── Client Agreements
     └── Ceremony Evidence
 
