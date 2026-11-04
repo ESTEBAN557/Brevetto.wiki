@@ -193,39 +193,7 @@ The development evaluation considers functional compliance, appropriate use of G
 
 ---
 
-# 6. Presentation
-
-This section documents the presentation and sprint review activities associated with Sprint 2.
-
-The presentations provide evidence of the progress achieved during the sprint and communicate the product's current state, business case, testing practices, and usability planning to the client and professors.
-
-### Documentation
-
-- [Sprint Review - Sprint 2](Sprint-Review-Sprint-2)
-- [Sprint 2 Presentation](Sprint-2-Presentation)
-
-### Deliverable Scope
-
-This section covers:
-
-- Sprint goal and committed functionality.
-- Progress achieved during Sprint 2.
-- Demonstration of the MVP Version 2.
-- Completed functionality and pending work.
-- Technical or functional debt identified during the sprint.
-- Summary of the second version of the business case.
-- Demonstration or summary of the automated software tests.
-- Presentation of test execution evidence and results.
-- Summary of the usability testing protocol.
-- Evidence supporting the work completed during the sprint.
-
-The client presentation follows the sprint review format, focusing on the sprint goal, progress, demonstrated functionality, and pending elements.
-
-The professor presentation includes the MVP demonstration, a summary of the business case, the usability testing protocol, and a demonstration of the automated software tests.
-
----
-
-# 7. Project Management
+# 6. Project Management
 
 This section contains the project management documentation and supporting evidence generated throughout Sprint 2.
 
@@ -286,15 +254,10 @@ Sprint 2
 ├── 5. MVP Development
 │   └── Sprint 2 MVP
 │
-├── 6. Presentation
-│   ├── Sprint Review - Sprint 2
-│   └── Sprint 2 Presentation
-│
-└── 7. Project Management
+└── 6. Project Management
     ├── Product Backlog
-    ├── Sprint 2 Backlog
-    ├── Client Agreements
-    └── Sprint 2 Ceremony Evidence
+    └── Client Agreements
+
 ```
 
 ---
