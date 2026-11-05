@@ -202,9 +202,7 @@ The objective is to maintain an updated record of sprint activities, decisions, 
 ### Documentation
 
 - [Product Backlog](Product-Backlog)
-- [Sprint 2 Backlog](Sprint-2-Backlog)
 - [Client Agreements](Client-Agreements)
-- [Sprint 2 Ceremony Evidence](Sprint-2-Ceremony-Evidence)
 
 ### Deliverable Scope
 
