@@ -35,6 +35,7 @@ The main objectives are:
 | Browser | Google Chrome |
 | Location | Coltebienes offices |
 | Session date | 2026-11-11 |
+| Session duration (P1) | About 60 minutes |
 | Evaluation type | Real usability evaluation with Coltebienes personnel |
 | Number of participants | 1 completed (P1); further sessions pending |
 | User profiles | Administrative personnel |
@@ -55,7 +56,7 @@ The main objectives are:
 | Role | Administrative personnel |
 | Area | Accounting |
 | Organization | Coltebienes S.A.S. |
-| Age range | Not recorded |
+| Age | 26 |
 | Digital experience | Not recorded |
 | Computer usage | Not recorded |
 | Document management experience | Works with company and client information as part of accounting tasks |
@@ -79,7 +80,18 @@ To be completed after the next session.
 | UT-02 | Validate an AI-suggested document | Not executed (exploratory session) | — | — | — |
 | UT-05 | Handle a customer request | Not executed (exploratory session) | — | — | — |
 | UT-06 | Use the user manual | Not executed (exploratory session) | — | — | — |
-| Exploration | Free exploration of the administrative portal and the client portal | Completed | Not recorded | Not recorded | Not recorded |
+| Exploration | Free exploration of the administrative portal and the client portal | Completed | About 20 min | Not recorded | Not recorded |
+
+#### Session timeline
+
+| Phase | Duration | Description |
+|---|---|---|
+| Introduction and explanation of the application | 20–25 min | The facilitator explained the purpose of Brevetto, the two portals, and the main workflows. |
+| Free exploration | About 20 min | P1 explored the administrative portal and the client portal on their own, thinking aloud. |
+| Recommendations and general questions | About 15 min | P1 shared recommendations, questions, and an overall opinion of the tool. |
+| **Total** | **About 60 min** | |
+
+The introduction took more than a third of the session. This suggests that a first-time user needs some context about the purpose and structure of the application before using it, which supports the value of the integrated user manual and of a short onboarding for new users.
 
 #### Observations during the exploration
 
@@ -189,6 +201,7 @@ One problem was found in an existing feature: **search by NIT already works but 
 ## 12. Limitations
 
 - Only one session has been completed so far.
+- The facilitator explained the application for 20–25 minutes before the exploration, so P1's exploration was not fully unaided.
 - The session with P1 was exploratory: task times, errors, assistance, and the numeric satisfaction score were not recorded.
 - No customer or tenant has participated yet, so hypotheses H-B and H-C cannot be evaluated.
 - AI classification was not tested in the session because the environment had no Gemini API key.
@@ -206,3 +219,4 @@ Pending activities:
 - Sprint 3 – Usability Testing Registration Sheet.
 - Brevetto source code repository: https://github.com/ESTEBAN557/Brevetto
 - Sprint 3 – Product Final Master Document.
+
