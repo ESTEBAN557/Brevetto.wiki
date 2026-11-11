@@ -35,6 +35,9 @@
 - [Bug Reports](Bug-Reports)
 - [Test Case Design - Sprint 2](Test-Case-Design-Sprint-2)
 - [Test Execution - Sprint 2](Test-Execution-Sprint-2)
+- [Test Case Design - Sprint 3](Test-Case-Design-Sprint-3)
+- [Test Execution - Sprint 3](Test-Execution-Sprint-3)
+
 
 # 3. Software Quality and Automated Testing
 
