@@ -13,8 +13,10 @@
 
 # Sprint 3
 
-- [[Sprint 3](https://github.com/ESTEBAN557/Brevetto/wiki/_Sidebar/Sprint-3)](Sprint-3)
-- [[Usability Testing Results Sprint 3](https://github.com/ESTEBAN557/Brevetto/wiki/_Sidebar/Usability-Testing-Results-Sprint-3)](Usability-Testing-Results-Sprint-3)
+- [[Sprint 3](https://github.com/ESTEBAN557/Brevetto/wiki/Sprint-3)](https://github.com/ESTEBAN557/Brevetto/wiki/Sprint-3)
+
+- [[Usability Testing Results Sprint 3](https://github.com/ESTEBAN557/Brevetto/wiki/Usability-Testing-Results-Sprint-3)](https://github.com/ESTEBAN557/Brevetto/wiki/Usability-Testing-Results-Sprint-3) 
+
 # 1. Business Case
 
 - [Business Description](Business-Description)
