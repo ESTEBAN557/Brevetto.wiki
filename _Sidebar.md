@@ -26,6 +26,7 @@
 - [Value Proposition](Value-Proposition)
 - [Financial Analysis](Financial-Analysis)
 - [Risk Analysis](Risk-Analysis)
+- [Project Feasibility](Project-Feasibility)
 
 # 2. Test Cases
 
