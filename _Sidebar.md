@@ -54,6 +54,7 @@
 
 - [Sprint 1 MVP](Sprint-1-MVP)
 - [Sprint 2 MVP](Sprint-2-MVP)
+- [Sprint 3 MVP](Sprint-3-MVP)
 
 ## Project Management
 
