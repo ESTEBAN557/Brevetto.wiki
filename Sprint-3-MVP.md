@@ -4,13 +4,14 @@
 
 ## Purpose
 
-This page documents the MVP functionality implemented for the Sprint 3 user stories related to contract-record retrieval, document access, auditability, and external document submission.
+This page documents the MVP functionality implemented and documented for the Sprint 3 user stories related to contract-record retrieval, document access and printing, auditability, and external document submission.
 
 The scope is traced to the following user stories and test cases from the product backlog:
 
 - US-018 — Search Contract Records.
 - US-019 — View Document.
 - US-020 — Download Document.
+- US-021 — Print Document.
 - US-022 — Filter Documents by Type.
 - US-023 — View Audit History for a Document.
 - US-024 — View Audit History for a Contract Record.
@@ -18,7 +19,7 @@ The scope is traced to the following user stories and test cases from the produc
 - US-026 — Submit Digital Document.
 - US-027 — Associate Document with Contract.
 
-The corresponding acceptance-test inventory contains 41 automated cases: TC-086 to TC-098 and TC-103 to TC-130. The numeric identifiers TC-099 to TC-102 are not active in the Sprint 3 acceptance-test file because the printing story (US-021) does not have its own acceptance-test block there. The printing button is covered separately by the browser interface tests and reuses the document-viewing flow.
+The documented Sprint 3 scope contains 45 designed cases: TC-086 to TC-130. The current acceptance-test source contains 41 executable methods for TC-086 to TC-098 and TC-103 to TC-130. The four printing cases, TC-099 to TC-102, are documented in the test design but still require their own executable acceptance methods.
 
 ---
 
@@ -29,6 +30,7 @@ The corresponding acceptance-test inventory contains 41 automated cases: TC-086 
 | US-018 | Search Contract Records | Document Retrieval | 1 | Must | 3 | Juan David Ortiz Moncada |
 | US-019 | View Document | Document Retrieval | 1 | Must | 2 | Felipe Giraldo Neira |
 | US-020 | Download Document | Document Retrieval | 2 | Must | 2 | Santiago Sanchez Lara |
+| US-021 | Print Document | Document Retrieval | 3 | Won't | 3 | — |
 | US-022 | Filter Documents by Type | Document Retrieval | 1 | Must | 2 | Isabella Bejarano López |
 | US-023 | View Audit History | Audit and Traceability | 1 | Must | 3 | Esteban Alvarez Garcia |
 | US-024 | View Record Audit History | Audit and Traceability | 2 | Must | 3 | Juan David Ortiz Moncada |
@@ -36,7 +38,7 @@ The corresponding acceptance-test inventory contains 41 automated cases: TC-086 
 | US-026 | Submit Digital Document | Web Document Submission | 2 | Must | 3 | Santiago Sanchez Lara |
 | US-027 | Associate Document with Contract | Web Document Submission | 2 | Must | 3 | Isabella Bejarano López |
 
-**Total committed scope:** 26 story points across nine Must-have stories.
+**Total documented scope:** 29 story points across ten stories. US-021 has priority **Won't** in the backlog, so its four acceptance cases are documented but are not included in the current executable acceptance-test file.
 
 ---
 
@@ -80,7 +82,13 @@ A user can request a secure download URL for a document. The response preserves 
 
 US-020 also includes the contract-record export capability documented in the main repository. The acceptance cases in this page focus on individual document download; the ZIP export has additional coverage in `test_export_zip.py`.
 
-### 2.4 Filtering documents by type — US-022
+### 2.4 Printing a document — US-021
+
+The user story defines a print action for an available document. The expected behavior is to send the selected document to the browser's printing function, use the document's content for the print output, report an unavailable file clearly, and leave the stored document unchanged.
+
+The current backlog priority is **Won't**, Release 3. The interface implementation is documented in the Sprint 3 product changes, but TC-099–TC-102 still require dedicated executable acceptance methods. They are therefore included in the test design and tracked as pending in the execution page.
+
+### 2.5 Filtering documents by type — US-022
 
 A user can filter the documents in a contract record by document type, remove the filter, and receive a clear empty-result message when no document matches. Filtered documents remain linked to the selected contract record.
 
@@ -90,7 +98,7 @@ A user can filter the documents in a contract record by document type, remove th
 
 The frontend provides a document-type selector, a remove-filters action, and an empty-state message.
 
-### 2.5 Document audit history — US-023
+### 2.6 Document audit history — US-023
 
 The system exposes the audit events associated with a document, including:
 
@@ -105,7 +113,7 @@ The system exposes the audit events associated with a document, including:
 
 - `GET /api/v1/documents/{id}/audit-trail/`.
 
-### 2.6 Contract-record audit history — US-024
+### 2.7 Contract-record audit history — US-024
 
 The system aggregates the audit events of the documents within a contract record. Users can identify the affected filing, the actor, the timestamp, the type of action, and the recorded metadata change. A record with no events returns an empty history rather than an error.
 
@@ -113,7 +121,7 @@ The system aggregates the audit events of the documents within a contract record
 
 - `GET /api/v1/contracts/{id}/audit-trail/`.
 
-### 2.7 Recording document actions — US-025
+### 2.8 Recording document actions — US-025
 
 Document actions are recorded with the information needed for traceability:
 
@@ -126,7 +134,7 @@ Document actions are recorded with the information needed for traceability:
 
 The audit log is append-only at the application level and is protected by the PostgreSQL immutability controls described in the project documentation.
 
-### 2.8 External digital submission — US-026
+### 2.9 External digital submission — US-026
 
 A client can verify a contract and submit a supported document through the public portal without using the internal staff interface. The system validates the file, creates a filing number, returns a receipt with a signature, and queues the received document for subsequent processing.
 
@@ -137,7 +145,7 @@ A client can verify a contract and submit a supported document through the publi
 
 Unsupported files are rejected with a validation message and do not create a document record.
 
-### 2.9 Associating a submitted document with a contract — US-027
+### 2.10 Associating a submitted document with a contract — US-027
 
 The public submission flow associates a valid document with the contract identified during portal verification. The receipt confirms the contract number, and the new document becomes available in the corresponding digital record. If the contract cannot be identified, the system reports the error and does not create the document.
 
@@ -152,6 +160,7 @@ The task lists from the product-backlog stories are consolidated below. “Imple
 | US-018 | Search by contract number, client, identification, address, and no-result criteria; display and open matching records. | Acceptance methods TC-086–TC-090 implemented; execution evidence pending. |
 | US-019 | List record documents, generate view URLs, preserve stored content, and handle unavailable files. | Acceptance methods TC-091–TC-094 implemented; execution evidence pending. |
 | US-020 | Generate individual download URLs, preserve original content, and handle unavailable files. | Acceptance methods TC-095–TC-098 implemented; ZIP export has separate tests. |
+| US-021 | Provide a print option, generate print output, preserve the original document, and handle unavailable files. | Test design TC-099–TC-102 documented; executable acceptance methods pending. |
 | US-022 | Expose document types, apply and remove filters, show empty results, and preserve record associations. | Acceptance methods TC-103–TC-107 implemented; execution evidence pending. |
 | US-023 | Retrieve document history, show actor and timestamp, show changes and consultations, and handle empty history. | Acceptance methods TC-108–TC-112 implemented; execution evidence pending. |
 | US-024 | Aggregate record events, show actors/timestamps, filter actions, show modifications, and handle empty history. | Acceptance methods TC-113–TC-117 implemented; execution evidence pending. |
@@ -200,6 +209,7 @@ The first seven conditions are represented in the implementation and acceptance-
 | US-018 | TC-086–TC-090 | Contract number, client, address, no results, and record access. |
 | US-019 | TC-091–TC-094 | Document listing, temporary view URL, preservation, and unavailable file. |
 | US-020 | TC-095–TC-098 | Original filename, stored bytes, unavailable file, and record preservation. |
+| US-021 | TC-099–TC-102 | Print option, print output, unavailable file, and preservation of the stored document. Dedicated executable methods are pending. |
 | US-022 | TC-103–TC-107 | Type list, active filter, filter removal, empty result, and record association. |
 | US-023 | TC-108–TC-112 | Document audit events, actor, timestamp, modifications, consultation, and empty history. |
 | US-024 | TC-113–TC-117 | Aggregated record history, actor, timestamp, modifications, filtered consultation, and empty history. |
@@ -211,9 +221,9 @@ The first seven conditions are represented in the implementation and acceptance-
 
 ## 8. MVP conclusion
 
-The implementation covers the central retrieval, traceability, and external-submission workflows required to make the Brevetto MVP useful to staff and clients. It also includes explicit behavior for missing files, invalid submissions, empty searches, and records without audit events.
+The implementation covers the central retrieval, traceability, printing, and external-submission workflows required to make the Brevetto MVP useful to staff and clients. It also includes explicit behavior for missing files, invalid submissions, empty searches, and records without audit events.
 
-The MVP is therefore **functionally complete at the API and service level for the nine stories documented here**, subject to preserving and publishing the execution evidence in [Test Execution - Sprint 3](Test-Execution-Sprint-3). Public production use remains subject to the deployment, data-protection, usability, and operational conditions documented in [Project Feasibility](Project-Feasibility).
+The MVP documentation now includes ten backlog stories. Nine stories have executable acceptance methods in the current source file, while US-021 has its four acceptance cases designed and tracked for implementation. Public production use remains subject to the deployment, data-protection, usability, and operational conditions documented in [Project Feasibility](Project-Feasibility).
 
 ## References
 
