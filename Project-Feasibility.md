@@ -1,7 +1,7 @@
 [← Back to Business Description](Business-Description)  
 [← Back to Sprint 3](Sprint-3)
 
-# Section 6. Project Feasibility
+# Project Feasibility
 
 ## Purpose
 
