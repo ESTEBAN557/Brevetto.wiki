@@ -1,7 +1,7 @@
 [← Back to Business Description](Business-Description)  
 [← Back to Sprint 3](Sprint-3)
 
-# Project Feasibility
+# Section 6. Project Feasibility
 
 ## Purpose
 
@@ -202,3 +202,4 @@ The conclusion is **not yet equivalent to approval for unrestricted production u
 - [Usability Testing Results – Sprint 3](Usability-Testing-Results-Sprint-3)
 - [Sprint 3](Sprint-3)
 - Brevetto source repository: https://github.com/ESTEBAN557/Brevetto
+
